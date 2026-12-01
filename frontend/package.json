@@ -2,7 +2,7 @@
   "name": "volleyos-frontend",
   "version": "11.3.4",
   "private": true,
-  "license": "AGPL-3.0-or-later",
+  "license": "MIT",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

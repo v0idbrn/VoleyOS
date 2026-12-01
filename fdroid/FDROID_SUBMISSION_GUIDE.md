@@ -1,6 +1,6 @@
 # VolleyOS → F-Droid / IzzyOnDroid / Obtainium submission guide
 
-VolleyOS ships as a single AGPL-3.0-or-later repo with **no proprietary SDKs,
+VolleyOS ships as a single MIT-licensed repo with **no proprietary SDKs,
 no telemetry, no Google dependency blobs**, so every fdroid-family store
 checkout is straightforward.
 

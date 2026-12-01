@@ -40,7 +40,7 @@ def signed_webhook(job_id: str, event: str = "paid") -> dict[str, str]:
 def test_root_and_privacy_headers() -> None:
     response = client.get("/")
     assert response.status_code == 200
-    assert response.json()["license"] == "AGPL-3.0-or-later"
+    assert response.json()["license"] == "MIT"
     assert response.headers["cache-control"] == "no-store"
     assert response.headers["x-content-type-options"] == "nosniff"
     assert response.headers["x-frame-options"] == "SAMEORIGIN"

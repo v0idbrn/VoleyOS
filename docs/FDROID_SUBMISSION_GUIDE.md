@@ -65,7 +65,7 @@ Builds:
     output: app/build/outputs/apk/fdroid/release/app-fdroid-release-unsigned.apk
 ```
 
-Keep `License: AGPL-3.0-or-later`, `SourceCode` and `Changelog` unchanged. Do not
+Keep `License: MIT`, `SourceCode` and `Changelog` unchanged. Do not
 add `AntiFeatures` unless the build actually has them; the offline build has
 none.
 
@@ -93,7 +93,7 @@ git push origin volleyos
 ```
 
 Open a merge request on GitLab. Answer the reviewer questions about the WebView
-shell, the absence of tracking and the AGPL licence. Typical review takes days
+shell, the absence of tracking and the MIT licence. Typical review takes days
 to a few weeks.
 
 ## 6. Digital Asset Links (only for TWA)

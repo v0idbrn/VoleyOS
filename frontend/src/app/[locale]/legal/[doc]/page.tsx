@@ -59,7 +59,7 @@ export default async function LegalPage({ params }: { params: Promise<RouteParam
       <header className="mt-8 border-b border-white/10 pb-6">
         <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-crimson">Documento legal</p>
         <h1 className="mt-2 text-3xl font-black tracking-tight md:text-4xl">{content.title}</h1>
-        <p className="mt-2 text-xs text-white/40">Actualizado: {content.updated} · AGPL-3.0-or-later</p>
+        <p className="mt-2 text-xs text-white/40">Actualizado: {content.updated} · MIT License</p>
         <p className="mt-4 text-sm leading-relaxed text-white/70">{content.intro}</p>
       </header>
 
@@ -75,7 +75,7 @@ export default async function LegalPage({ params }: { params: Promise<RouteParam
       </div>
 
       <footer className="mt-10 border-t border-white/10 pt-4 text-[11px] text-white/40">
-        <p>VolleyOS Global · AGPL-3.0-or-later · cloud@volleyos.app</p>
+        <p>VolleyOS Global · MIT License · cloud@volleyos.app</p>
         <div className="mt-2 flex flex-wrap gap-3">
           {LEGAL_DOCS.map((slug) => (
             <a key={slug} href={`/${locale}/legal/${slug}`} className={`hover:text-volt ${slug === doc ? "text-white" : ""}`}>

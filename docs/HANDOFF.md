@@ -2,7 +2,7 @@
 
 ## Sprint 0 - setup
 - Monorepo scaffolded: `backend/`, `frontend/`, `fastlane/`, `docs/`, `.agents/skills/`.
-- AGPL-3.0-or-later `LICENSE`, `THIRD_PARTY_LICENSES.md`, `AGENTS.md`.
+- MIT `LICENSE`, `THIRD_PARTY_LICENSES.md`, `AGENTS.md`.
 - Backend venv installed, frontend dependencies installed.
 
 ## Sprint 1 - engines 1-6
@@ -31,7 +31,7 @@
 
 ## Sprint 5 - legal pages
 - `/es|en|pt/legal/{terms,privacy,disclaimer,trademarks}` (12 SSG routes).
-- Content covers AGPL, HMAC paywall, ephemeral vault, Cloud data retention,
+- Content covers MIT licence, HMAC paywall, ephemeral vault, Cloud data retention,
   FIVB/VAR/health disclaimers and third-party trademark attribution.
 - 21 vitest tests green.
 

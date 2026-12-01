@@ -23,12 +23,12 @@ export const LEGAL: Record<LegalDoc, Record<Locale, LegalPage>> = {
     es: {
       title: "Términos de servicio",
       updated: "2026-10-22",
-      intro: "VolleyOS Global es software libre bajo AGPL-3.0-or-later. Al usarlo aceptás estos términos y la licencia.",
+      intro: "VolleyOS Global es software libre bajo licencia MIT. Al usarlo aceptás estos términos y la licencia.",
       sections: [
         {
           heading: "1. Licencia y garantía",
           paragraphs: [
-            "El código se distribuye tal cual, sin garantía de ningún tipo. Podés usarlo, estudiarlo, modificarlo y redistribuirlo bajo AGPL-3.0-or-later.",
+            "El código se distribuye tal cual, sin garantía de ningún tipo. Podés usarlo, estudiarlo, modificarlo y redistribuirlo bajo licencia MIT.",
             "Las builds F-Droid son gratuitas y no requieren cuenta. Las builds Cloud agregan servicios de pago opcionales.",
           ],
         },
@@ -56,12 +56,12 @@ export const LEGAL: Record<LegalDoc, Record<Locale, LegalPage>> = {
     en: {
       title: "Terms of service",
       updated: "2026-10-22",
-      intro: "VolleyOS Global is free software under AGPL-3.0-or-later. By using it you accept these terms and the licence.",
+      intro: "VolleyOS Global is free software under the MIT License. By using it you accept these terms and the licence.",
       sections: [
         {
           heading: "1. Licence and warranty",
           paragraphs: [
-            "The code is provided as is, without warranty of any kind. You may use, study, modify and redistribute it under AGPL-3.0-or-later.",
+            "The code is provided as is, without warranty of any kind. You may use, study, modify and redistribute it under the MIT License.",
             "F-Droid builds are free and require no account. Cloud builds add optional paid services.",
           ],
         },
@@ -89,12 +89,12 @@ export const LEGAL: Record<LegalDoc, Record<Locale, LegalPage>> = {
     pt: {
       title: "Termos de serviço",
       updated: "2026-10-22",
-      intro: "VolleyOS Global é software livre sob AGPL-3.0-or-later. Ao usá-lo você aceita estes termos e a licença.",
+      intro: "VolleyOS Global é software livre sob a licença MIT. Ao usá-lo você aceita estes termos e a licença.",
       sections: [
         {
           heading: "1. Licença e garantia",
           paragraphs: [
-            "O código é fornecido como está, sem garantia de qualquer tipo. Você pode usá-lo, estudá-lo, modificá-lo e redistribuí-lo sob AGPL-3.0-or-later.",
+            "O código é fornecido como está, sem garantia de qualquer tipo. Você pode usá-lo, estudá-lo, modificá-lo e redistribuí-lo sob a licença MIT.",
             "As builds F-Droid são gratuitas e não exigem conta. As builds Cloud adicionam serviços pagos opcionais.",
           ],
         },
@@ -325,7 +325,7 @@ export const LEGAL: Record<LegalDoc, Record<Locale, LegalPage>> = {
         {
           heading: "1. Nuestra marca",
           paragraphs: [
-            "El nombre VolleyOS, el logo y la identidad visual son parte del proyecto libre. El código está bajo AGPL-3.0-or-later.",
+            "El nombre VolleyOS, el logo y la identidad visual son parte del proyecto libre. El código está bajo licencia MIT.",
             "Podés forkear y redistribuir el código; para usar la marca en un producto derivado, pedí permiso.",
           ],
         },
@@ -353,7 +353,7 @@ export const LEGAL: Record<LegalDoc, Record<Locale, LegalPage>> = {
         {
           heading: "1. Our mark",
           paragraphs: [
-            "The VolleyOS name, logo and visual identity are part of the free project. Code is under AGPL-3.0-or-later.",
+            "The VolleyOS name, logo and visual identity are part of the free project. Code is under the MIT License.",
             "You may fork and redistribute the code; ask permission before using the mark in a derivative product.",
           ],
         },
@@ -381,7 +381,7 @@ export const LEGAL: Record<LegalDoc, Record<Locale, LegalPage>> = {
         {
           heading: "1. Nossa marca",
           paragraphs: [
-            "O nome VolleyOS, o logo e a identidade visual fazem parte do projeto livre. O código está sob AGPL-3.0-or-later.",
+            "O nome VolleyOS, o logo e a identidade visual fazem parte do projeto livre. O código está sob a licença MIT.",
             "Você pode fazer fork e redistribuir o código; peça permissão antes de usar a marca em um produto derivado.",
           ],
         },

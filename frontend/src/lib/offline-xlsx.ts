@@ -305,7 +305,7 @@ footer{margin-top:18px;font-size:9px;color:#666}
 </style></head><body>
 <button class="no-print" onclick="window.print()">${xml(copy.print)}</button>
 <h1>${xml(report.title)}</h1>
-<div class="meta">${xml(report.module)} · ${xml(report.generatedAt)} · VolleyOS · AGPL-3.0-or-later</div>
+<div class="meta">${xml(report.module)} · ${xml(report.generatedAt)} · VolleyOS · MIT License</div>
 <div class="seal">VOS-SEAL ${seal}</div>
 ${report.sheets.map((sheet) => `<h2>${xml(sheet.name)}</h2>${sheetTable(sheet)}`).join("")}
 <footer>${xml(copy.footer)}</footer>

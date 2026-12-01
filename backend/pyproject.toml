@@ -5,10 +5,10 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "volleyos-backend"
 version = "7.0.0"
-description = "VolleyOS Global - volleyball operating system (AGPL-3.0-or-later)"
-readme = { text = "VolleyOS Global backend: 24 Decimal-only volleyball engines and a FastAPI API (AGPL-3.0-or-later).", content-type = "text/markdown" }
+description = "VolleyOS Global - volleyball operating system (MIT License)"
+readme = { text = "VolleyOS Global backend: 24 Decimal-only volleyball engines and a FastAPI API (MIT License).", content-type = "text/markdown" }
 requires-python = ">=3.11"
-license = { text = "AGPL-3.0-or-later" }
+license = { text = "MIT" }
 dependencies = [
   "fastapi>=0.115",
   "uvicorn[standard]>=0.32",

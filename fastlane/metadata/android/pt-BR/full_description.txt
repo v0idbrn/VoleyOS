@@ -41,7 +41,7 @@ FEITO PRA QUADRA REAL
 🗑️ Cofre efêmero: relatórios ficam no armazenamento local e são destruídos com um toque, com recibo UTC.
 📊 Exportação Excel com nota de auditoria em cada cálculo.
 🛡️ Escudo de segurança: saneamento de entradas, proteção contra injeção de fórmulas, teto de 256 KiB e limite de requisições na API.
-📜 Software livre AGPL-3.0-or-later. Sem SDKs proprietários.
+📜 Software livre sob licença MIT. Sem SDKs proprietários.
 
 PRO CLOUD (OPCIONAL)
 Clubes que transmitem ou organizam ligas podem comprar passes por evento para torneios multi-quadra, overlay com marca própria, API e webhooks de pagamento assinados com HMAC. O app gratuito nunca fica bloqueado.

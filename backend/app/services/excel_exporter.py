@@ -17,7 +17,7 @@ CellValue: TypeAlias = str | int | Decimal
 Row: TypeAlias = dict[str, CellValue]
 
 AUDIT_NOTE = (
-    "Generado por VolleyOS Global (AGPL-3.0-or-later). Cálculos en Decimal, "
+    "Generado por VolleyOS Global (MIT License). Cálculos en Decimal, "
     "procesados localmente, sin telemetría. Este reporte es informativo y no "
     "constituye asesoramiento médico ni decisión arbitral oficial."
 )
@@ -47,7 +47,7 @@ def export_xlsx(
     workbook.properties.creator = "VolleyOS Global"
     workbook.properties.title = title
     workbook.properties.description = f"VolleyOS {kind} report"
-    workbook.properties.license = "AGPL-3.0-or-later"
+    workbook.properties.license = "MIT"
 
     summary_sheet = workbook.active
     assert summary_sheet is not None

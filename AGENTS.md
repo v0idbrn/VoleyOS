@@ -18,4 +18,4 @@ cd frontend && npm run typecheck && npm run test && npm run build
 - Every engine lives in `backend/app/services/` and has a TS mirror in `frontend/src/lib/local-engines.ts`.
 - Privacy headers on every API response: no-store, nosniff, DENY, no-referrer.
 - Dual build: `NEXT_PUBLIC_BUILD_TARGET=cloud|fdroid`.
-- Licence: AGPL-3.0-or-later. No proprietary SDKs, no telemetry.
+- Licence: MIT. No proprietary SDKs, no telemetry.

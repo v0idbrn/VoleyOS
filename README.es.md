@@ -8,7 +8,7 @@
 [![Módulos](https://img.shields.io/badge/módulos-61-FF3B5C?style=for-the-badge&color=EAB308)](#enciclopedia-de-los-61-módulos)
 [![Offline](https://img.shields.io/badge/100%25-offline--primero-FF3B5C?style=for-the-badge&color=EAB308)](#por-qué-existe-volleyos)
 [![Android](https://img.shields.io/badge/APK%20Android-voleyos--universal-FF3B5C?style=for-the-badge&color=EAB308)](https://github.com/v0idbrn/VoleyOS/releases/latest/download/voleyos-universal.apk)
-[![Licencia](https://img.shields.io/badge/licencia-AGPL--3.0--o--posterior-FF3B5C?style=for-the-badge&color=EAB308)](LICENSE)
+[![Licencia](https://img.shields.io/badge/licencia-MIT-FF3B5C?style=for-the-badge&color=EAB308)](LICENSE)
 
 ## 📱 Descargar APK para Android
 
@@ -318,4 +318,4 @@ cd frontend && npm run typecheck && npm run test && npm run build
 
 ## Licencia
 
-AGPL-3.0-or-later (ver `LICENSE`). Amable con F-Droid: sin rastreo, sin SDKs propietarios, sin telemetría. El White-Label comercial corre bajo acuerdo aparte — el core abierto queda abierto.
+MIT (ver `LICENSE`). Amable con F-Droid: sin rastreo, sin SDKs propietarios, sin telemetría. El White-Label comercial corre bajo acuerdo aparte — el core abierto queda abierto.

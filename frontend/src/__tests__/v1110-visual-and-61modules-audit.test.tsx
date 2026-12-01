@@ -55,7 +55,7 @@ const BRAND_ALLOWLIST = /DataVolley|VoiceOver|iPhone|iCloud|kPa|eScoresheet|What
 const ACRONYM_ALLOWLIST = new Set([
   "ACWR", "PDF", "CSV", "FIVB", "MMR", "USB", "SMS", "QR", "AI", "IA", "ELO", "OLED", "TV", "PC", "MVP",
   "K1", "K2", "SO", "R1", "R2", "R3", "R4", "R5", "R6", "SET", "PRO", "FOSS", "CLOUD", "HMAC", "VOS",
-  "CPU", "GPU", "URL", "API", "AGPL", "WA", "PNG", "EDL", "CPM", "USD", "AR", "BR", "ES", "MX", "US",
+  "CPU", "GPU", "URL", "API", "MIT", "WA", "PNG", "EDL", "CPM", "USD", "AR", "BR", "ES", "MX", "US",
 ]);
 const ENUM_TOKENS = Object.keys(ENUM_LABELS).filter((token) => /^[A-Z]/.test(token));
 

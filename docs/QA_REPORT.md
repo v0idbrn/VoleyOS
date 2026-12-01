@@ -82,7 +82,7 @@ Next.js 15.1.6, Docker 29.5.3 (daemon unavailable).
 - No analytics, ads, crash reporting, proprietary SDKs or telemetry.
 - Vault uses localStorage only; destruction emits a local signed-style receipt.
 - API responses are `no-store`; CORS wildcard without credentials.
-- Legal pages cover AGPL, payments, retention, FIVB/health disclaimers and
+- Legal pages cover the MIT licence, payments, retention, FIVB/health disclaimers and
   trademarks.
 
 ## Known limits

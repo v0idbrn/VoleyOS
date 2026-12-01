@@ -1786,7 +1786,7 @@ export function VolleyOSHub({ locale: routeLocale }: { locale: Locale }) {
                 </section>
 
                 <p className="mt-6 text-center text-[9px] uppercase tracking-[0.18em] text-white/25">
-                  {t(locale, "61 motores locales · 0 telemetría · AGPL-3.0", "61 local engines · 0 telemetry · AGPL-3.0", "61 motores locais · 0 telemetria · AGPL-3.0")}
+                  {t(locale, "61 motores locales · 0 telemetría · MIT", "61 local engines · 0 telemetry · MIT", "61 motores locais · 0 telemetria · MIT")}
                 </p>
               </div>
             ) : null}
@@ -2269,7 +2269,7 @@ export function VolleyOSHub({ locale: routeLocale }: { locale: Locale }) {
                 </details>
 
                 <p className="mt-6 text-center text-[9px] text-white/30">
-                  © {new Date().getFullYear()} VolleyOS Global · AGPL-3.0-or-later · {t(locale, "hecho para canchas reales", "built for real courts", "feito para quadras reais")}
+                  © {new Date().getFullYear()} VolleyOS Global · MIT License · {t(locale, "hecho para canchas reales", "built for real courts", "feito para quadras reais")}
                 </p>
                 {monetizationOpen && (
                   <MonetizationModal

@@ -31,7 +31,7 @@ app = FastAPI(
         "Decimal-only maths, no telemetry."
     ),
     contact={"name": "VolleyOS Global", "url": "https://github.com/v0idbrn/VoleyOS"},
-    license_info={"name": "AGPL-3.0-or-later", "url": "https://www.gnu.org/licenses/agpl-3.0.html"},
+    license_info={"name": "MIT", "url": "https://opensource.org/license/mit"},
 )
 
 app.add_middleware(SecurityShieldMiddleware)
@@ -73,7 +73,7 @@ def root() -> dict[str, str]:
     return {
         "name": "VolleyOS Global",
         "version": "7.0.0",
-        "license": "AGPL-3.0-or-later",
+        "license": "MIT",
         "docs": "/docs",
         "openapi": "/openapi.json",
         "modules_endpoint": "/api/v1/catalog/modules",

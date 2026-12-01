@@ -600,7 +600,7 @@ async function run() {
     await cdp.eval(
       "window.__promoHero(" +
         "'VoleyOS v11.3.3'," +
-        "'100% Offline · Free & Open Source (AGPL-3.0) · github.com/v0idbrn/VoleyOS'," +
+        "'100% Offline · Free & Open Source (MIT) · github.com/v0idbrn/VoleyOS'," +
         "'61 Local Engines · 6v6 & 7-Player (6+1) Rotation · .DVW Scouting · 4.2 MB APK'" +
       ")"
     );

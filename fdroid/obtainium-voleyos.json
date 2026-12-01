@@ -7,5 +7,5 @@
   "apkFilterRegEx": "voleyos-universal",
   "releaseDateAsVersion": false,
   "versionExtractionRegEx": "",
-  "about": "Offline-first volleyball OS: 61 modules, AGPL-3.0-or-later, zero telemetry."
+  "about": "Offline-first volleyball OS: 61 modules, MIT License, zero telemetry."
 }

@@ -1,7 +1,7 @@
 # Contributing to VolleyOS
 
 Thanks for helping build the volleyball operating system. This project is
-AGPL-3.0-or-later and welcomes code, translations, drills and bug reports.
+MIT licensed and welcomes code, translations, drills and bug reports.
 
 ## Ground rules
 
@@ -86,5 +86,5 @@ vulnerabilities, follow `SECURITY.md` and use a private advisory instead.
 
 ## Licence
 
-By contributing you agree that your work is released under
-AGPL-3.0-or-later and that you have the right to submit it.
+By contributing you agree that your work is released under the
+MIT License and that you have the right to submit it.

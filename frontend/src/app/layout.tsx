@@ -10,7 +10,7 @@ const SOCIAL_CARD = `${SOCIAL_ORIGIN}/og-preview.png`;
 const SOCIAL_TITLE =
   "VoleyOS v11.3 — Offline Volleyball Scoreboard, 5-1 Tactical Suite & .DVW Scout";
 const SOCIAL_DESCRIPTION =
-  "61 offline volleyball engines: 2-tap DataVolley .DVW scouting, FIVB 5-1 overlap boards, giant gym scoreboards and tournaments. ES/EN/PT, no telemetry. AGPL-3.0.";
+  "61 offline volleyball engines: 2-tap DataVolley .DVW scouting, FIVB 5-1 overlap boards, giant gym scoreboards and tournaments. ES/EN/PT, no telemetry. MIT License.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SOCIAL_ORIGIN),

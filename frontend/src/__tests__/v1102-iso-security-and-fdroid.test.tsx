@@ -166,7 +166,7 @@ describe("v11.0.2 ISO security, rotation bypass & F-Droid", () => {
   /* Phase 4 — F-Droid / metadata compliance ------------------------------- */
   it("ships F-Droid files, DependencyInfo opt-out and bounded fastlane metadata", () => {
     expect(readFileSync(repo("android/app/build.gradle"), "utf8")).toContain("includeInApk = false");
-    expect(readFileSync(repo("fdroid/org.voleyos.global.yml"), "utf8")).toContain("AGPL-3.0-or-later");
+    expect(readFileSync(repo("fdroid/org.voleyos.global.yml"), "utf8")).toContain("License: MIT");
     expect(readFileSync(repo("fdroid/obtainium-voleyos.json"), "utf8")).toContain("voleyos-universal");
 
     for (const locale of ["en-US", "es-ES", "pt-BR"]) {

@@ -356,9 +356,9 @@ export const SHARED_FAQ: Array<{ question: L; answer: L }> = [
   {
     question: l("¿Qué licencia tiene VolleyOS?", "What licence does VolleyOS use?", "Qual licença o VolleyOS usa?"),
     answer: l(
-      "AGPL-3.0-or-later. Podés usar, estudiar, modificar y redistribuir el código, incluso comercialmente, manteniendo la licencia.",
-      "AGPL-3.0-or-later. You may use, study, modify and redistribute the code, even commercially, keeping the licence.",
-      "AGPL-3.0-or-later. Você pode usar, estudar, modificar e redistribuir o código, até comercialmente, mantendo a licença.",
+      "MIT License. You may use, study, modify and redistribute the code, including commercially, keeping the copyright and licence notice.",
+      "MIT License. You may use, study, modify and redistribute the code, including commercially, keeping the copyright and licence notice.",
+      "MIT License. Você pode usar, estudar, modificar e redistribuir o código, inclusive comercialmente, mantendo o aviso de copyright e licença.",
     ),
   },
 ];
