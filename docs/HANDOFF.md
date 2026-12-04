@@ -253,3 +253,6 @@
 
 Next: v8.0.0 release build, tag, GitHub Release, private creator APK and
 artifact cleanup. Then optionally account auth and WebSocket live rooms.
+
+> Third-party product, format and organisation names are trademarks of their
+> owners, used here only as factual references; no endorsement is implied.

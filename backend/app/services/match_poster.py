@@ -1,4 +1,4 @@
-﻿"""Module 30 - escaped SVG match poster for stories and feeds."""
+"""Module 30 - escaped SVG match poster for stories and feeds."""
 
 from __future__ import annotations
 

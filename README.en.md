@@ -81,7 +81,7 @@ Volleyball is scored, coached and organised on the worst surfaces for technology
 
 - **Scorers** cannot type with gloves in a noisy gym: VolleyOS scores with the physical volume buttons, shows a giant gym screen readable at 30 metres, and never needs internet.
 - **Coaches** have no time for four-tap data entry: scouting, tempo, rotation validation and load monitoring run in one tap each, with results readable mid-set.
-- **Referees** must keep an official sheet offline: VolleyOS produces a printable A4 FIVB acta with sets, substitutions, sanctions and a SHA-256 seal, plus an air-gapped QR clone of the live scoreboard for the score table.
+- **Referees** must keep an official sheet offline: VolleyOS produces a printable A4 acta with sets, substitutions, sanctions and a SHA-256 seal, plus an air-gapped QR clone of the live scoreboard for the score table.
 - **Organisers** draw brackets on napkins: VolleyOS seeds elimination brackets, balances pickup teams, splits court costs to the exact cent and values sponsor decks.
 - **Fans** want context without accounts: companion trivia, world court slang and match posters run locally.
 
@@ -221,7 +221,7 @@ Six role profiles, ten or eleven modules each. Every entry says what the module 
 | 36 | Player Career Passport (`player-career`) | Hands a club-ready progress dossier. | Grade the 5 axes vs benchmarks; get the 0-100 index and the next improvement. |
 | 43 | ELO / FIVB Ranking (`elo-ranking`) | Ranks teams with margin weighting, not just win/loss. | Enter ratings and result; read the new ratings step by step. |
 | 48 | Air-Gapped QR Sync (`qr-sync`) | Clones state between phones with no network at all. | Choose payload and matrix size; scan the signed SVG matrix with both devices offline. |
-| 50 | FIVB Scoresheet (`fivb-escoresheet`) | Produces the official A4 acta including sanctions. | Enter sets (Bo3/Bo5), subs, sanctions and signatures; print the acta. |
+| 50 | FIVB Scoresheet (`fivb-escoresheet`) | Produces an A4 acta including sanctions. | Enter sets (Bo3/Bo5), subs, sanctions and signatures; print the acta. |
 | 56 | Tiebreak Commander (`tiebreak-commander`) | Referees the deciding set calmly at 14-14. | Enter score and server; read the phase, switch alert and the recommendation. |
 
 ### Fans
@@ -319,3 +319,5 @@ cd frontend && npm run typecheck && npm run test && npm run build
 ## License
 
 MIT (see LICENSE). F-Droid friendly: no tracking, no proprietary SDKs, no telemetry. Commercial White-Label runs under a separate agreement - the open core stays open.
+
+Third-party names (governing-body rules, scouting formats, streaming and payment services) are trademarks of their respective owners and are used only for factual compatibility reference; no affiliation or endorsement is implied.

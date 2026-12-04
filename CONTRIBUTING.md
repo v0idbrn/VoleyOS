@@ -88,3 +88,6 @@ vulnerabilities, follow `SECURITY.md` and use a private advisory instead.
 
 By contributing you agree that your work is released under the
 MIT License and that you have the right to submit it.
+
+Third-party product and organisation names are trademarks of their owners; use
+them only as factual references, never to claim affiliation or endorsement.

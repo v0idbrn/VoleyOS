@@ -82,3 +82,10 @@ invalidates previously issued seals; re-sign archived sheets if needed.
 We will not pursue legal action against researchers who act in good faith,
 avoid privacy violations and data destruction, and give us reasonable time to
 fix the issue before disclosure.
+
+## Third-party names
+
+Product, format and organisation names referenced in this policy and in the
+project documentation are trademarks of their respective owners. They are used
+only for factual reference (compatibility, file formats, official rules) and do
+not imply affiliation, sponsorship or endorsement.

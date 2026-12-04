@@ -19,3 +19,4 @@ cd frontend && npm run typecheck && npm run test && npm run build
 - Privacy headers on every API response: no-store, nosniff, DENY, no-referrer.
 - Dual build: `NEXT_PUBLIC_BUILD_TARGET=cloud|fdroid`.
 - Licence: MIT. No proprietary SDKs, no telemetry.
+- Third-party names in docs are trademarks of their owners, used nominatively; no affiliation or endorsement is implied.

@@ -113,3 +113,6 @@ the recommended route for the free build.
   request updating `commit` and `versionName`.
 - Keep Cloud payment code server-side only. Shipping Stripe or Play Billing in
   the F-Droid flavour would add non-free dependencies and fail review.
+
+> Third-party product, format and organisation names are trademarks of their
+> owners, used here only as factual references; no endorsement is implied.

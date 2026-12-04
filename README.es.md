@@ -81,7 +81,7 @@ El voleibol se anota, se entrena y se organiza en las **peores superficies para 
 
 - **Anotadores** no pueden escribir con guantes en un gimnasio ruidoso: VolleyOS anota con los **botones de volumen físicos**, muestra una **pantalla gigante legible a 30 metros** y nunca pide internet.
 - **DTs** no tienen tiempo para cuatro toques por dato: scouting, tempi, validación de rotación y monitoreo de carga corren en un toque, con resultados legibles en mitad del set.
-- **Árbitros** deben conservar la planilla oficial offline: VolleyOS produce un acta A4 FIVB imprimible con sets, cambios, sanciones y sello SHA-256, más un clon QR de la pizarra viva para la mesa, sin conexión.
+- **Árbitros** deben conservar la planilla oficial offline: VolleyOS produce un acta A4 imprimible con sets, cambios, sanciones y sello SHA-256, más un clon QR de la pizarra viva para la mesa, sin conexión.
 - **Organizadores** arman llaves en servilletas: VolleyOS siembra llaves eliminatorias, equilibra picaditos, rajea costos de cancha a centavo exacto y valora decks de sponsors.
 - **Hinchas** quieren contexto sin cuentas: trivia de tribuna, jerga mundial de cancha y pósters corren localmente.
 
@@ -221,7 +221,7 @@ Seis perfiles de rol, diez u once módulos cada uno. Cada entrada: para **qué**
 | 36 | Pasaporte de Carrera (`player-career`) | Entrega un dossier de progresión listo para el club. | Calificá los 5 ejes contra referencias; salís con índice 0-100 y la próxima mejora. |
 | 43 | Ranking ELO / FIVB (`elo-ranking`) | Rankea equipos ponderando margen, no solo victoria. | Entrá ratings y resultado; leés los ratings nuevos paso a paso. |
 | 48 | Sincro QR sin Conexión (`qr-sync`) | Clona estado entre teléfonos sin red alguna. | Elegí payload y tamaño de matriz; escaneá la matriz SVG firmada con ambos aparatos offline. |
-| 50 | Planilla FIVB (`fivb-escoresheet`) | Produce el acta A4 oficial con sanciones incluidas. | Entrá sets (Bo3/Bo5), cambios, sanciones y firmas; imprimí el acta. |
+| 50 | Planilla FIVB (`fivb-escoresheet`) | Produce un acta A4 con sanciones incluidas. | Entrá sets (Bo3/Bo5), cambios, sanciones y firmas; imprimí el acta. |
 | 56 | Comandante de Tie-Break (`tiebreak-commander`) | Arbitra el set definitorio con calma a 14-14. | Entrá marcador y sacador; leés fase, aviso de cambio de lado y la recomendación. |
 
 ### Tribuna & Redes
@@ -319,3 +319,5 @@ cd frontend && npm run typecheck && npm run test && npm run build
 ## Licencia
 
 MIT (ver `LICENSE`). Amable con F-Droid: sin rastreo, sin SDKs propietarios, sin telemetría. El White-Label comercial corre bajo acuerdo aparte — el core abierto queda abierto.
+
+Los nombres de terceros (reglas de organismos oficiales, formatos de scouting, servicios de streaming y pago) son marcas de sus respectivos titulares y se usan solo como referencia factual de compatibilidad; no implican afiliación ni endoso.

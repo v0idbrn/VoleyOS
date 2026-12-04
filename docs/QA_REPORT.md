@@ -99,3 +99,6 @@ Next.js 15.1.6, Docker 29.5.3 (daemon unavailable).
 - Docker images were not built in this environment (daemon down); run
   `docker compose build && docker compose up` before publishing.
 - SEO deliberately ships 52 curated entries instead of thin permutations.
+
+> Third-party product, format and organisation names are trademarks of their
+> owners, used here only as factual references; no endorsement is implied.

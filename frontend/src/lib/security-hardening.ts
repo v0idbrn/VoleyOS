@@ -13,7 +13,11 @@ function utf8ByteLength(value: string): number {
 /* ------------------------------------------------ untrusted string hygiene */
 
 /** Bidi spoofing: LRE/RLE/PDF/LRO/RLO/ALM + isolates + invisible joiners. */
-const BIDI_CHARS = /[\u200B-\u200F\u202A-\u202E\u2066-\u2069\u206A-\u206F\uFEFF]/g;
+const BIDI_CODES = [
+  0x200b, 0x200c, 0x200d, 0x200e, 0x200f, 0x202a, 0x202b, 0x202c, 0x202d, 0x202e,
+  0x2066, 0x2067, 0x2068, 0x2069, 0x206a, 0x206b, 0x206c, 0x206d, 0x206e, 0x206f, 0xfeff,
+];
+const BIDI_CHARS = new RegExp(`[${BIDI_CODES.map((code) => String.fromCharCode(code)).join("")}]`, "g");
 const DANGEROUS_FRAGMENTS = [
   /<\s*script[\s\S]*?(>|$)/gi,
   /<\s*\/?\s*[a-z][^>]*>/gi,

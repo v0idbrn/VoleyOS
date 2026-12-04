@@ -593,7 +593,7 @@ public class MainActivity extends Activity {
             return (short) rounded;
         }
 
-        /** Active non-loopback IPv4 of this phone (hotspot: 192.168.43.1 / 192.168.137.1). */
+        /** Active non-loopback IPv4 of this phone (the hotspot default gateway range). */
         private InetAddress findLocalIpv4() {
             try {
                 Enumeration<NetworkInterface> interfaces = NetworkInterface.getNetworkInterfaces();

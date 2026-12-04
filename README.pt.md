@@ -81,7 +81,7 @@ O vôlei é anotado, treinado e organizado nas **piores superfícies para tecnol
 
 - **Anotadores** não podem digitar de luva num ginásio barulhento: o VolleyOS anota com os **botões físicos de volume**, mostra uma **tela gigante legível a 30 metros** e nunca pede internet.
 - **Técnicos** não têm tempo para quatro toques por dado: scouting, tempos, validação de rodízio e monitor de carga rodam em um toque, com resultados legíveis no meio do set.
-- **Árbitros** precisam manter a súmula oficial offline: o VolleyOS produz uma súmula A4 FIVB imprimível com sets, substituições, punições e selo SHA-256, mais um clone QR do placar ao vivo para a mesa, sem conexão.
+- **Árbitros** precisam manter a súmula oficial offline: o VolleyOS produz uma súmula A4 imprimível com sets, substituições, punições e selo SHA-256, mais um clone QR do placar ao vivo para a mesa, sem conexão.
 - **Organizadores** desenham chaves em guardanapo: o VolleyOS semeia chaves eliminatórias, equilibra rachas, racha custos de quadra no centavo exato e valor decks de patrocinadores.
 - **Torcidas** querem contexto sem conta: trivia de arquibancada, gírias mundiais de quadra e pôsteres rodam localmente.
 
@@ -221,7 +221,7 @@ Seis perfis, dez ou onze módulos cada. Cada entrada: para **que** serve e **com
 | 36 | Passaporte de Carreira (`player-career`) | Entrega um dossiê de progressão pronto pro clube. | Note os 5 eixos contra referências; saia com índice 0-100 e a próxima melhoria. |
 | 43 | Ranking ELO / FIVB (`elo-ranking`) | Ranqueia times ponderando margem, não só vitória. | Entre ratings e resultado; leia os ratings novos passo a passo. |
 | 48 | Sincronia QR Sem Conexão (`qr-sync`) | Clona estado entre celulares sem rede alguma. | Escolha payload e tamanho de matriz; escaneie a matriz SVG assinada com os dois aparelhos offline. |
-| 50 | Súmula FIVB (`fivb-escoresheet`) | Produz a súmula A4 oficial com punições incluídas. | Entre sets (Bo3/Bo5), trocas, punições e assinaturas; imprima a súmula. |
+| 50 | Súmula FIVB (`fivb-escoresheet`) | Produz uma súmula A4 com punições incluídas. | Entre sets (Bo3/Bo5), trocas, punições e assinaturas; imprima a súmula. |
 | 56 | Comandante de Tie-Break (`tiebreak-commander`) | Arbitra o set decisivo com calma em 14-14. | Entre placar e sacador; leia fase, aviso de troca de lado e a recomendação. |
 
 ### Torcida e Redes
@@ -319,3 +319,5 @@ cd frontend && npm run typecheck && npm run test && npm run build
 ## Licença
 
 MIT (ver `LICENSE`). Amigável ao F-Droid: sem rastreamento, sem SDKs proprietários, sem telemetria. O White-Label comercial roda sob contrato apartado - o core aberto continua aberto.
+
+Nomes de terceiros (regras de entidades oficiais, formatos de scouting, serviços de streaming e pagamento) são marcas de seus respectivos titulares e são usados apenas como referência factual de compatibilidade; não implicam afiliação nem endosso.

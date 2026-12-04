@@ -123,3 +123,6 @@ The API exposes an HMAC webhook, not a checkout provider integration.
 - API 5xx rate, job creation volume, 402 -> 200 conversion, download failures.
 - Web: Core Web Vitals, 404s in Search Console, install events from the manifest.
 - Privacy: confirm no third-party requests appear in the browser network panel.
+
+> Third-party product, format and organisation names are trademarks of their
+> owners, used here only as factual references; no endorsement is implied.
