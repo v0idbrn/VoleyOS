@@ -9,6 +9,7 @@ import { AcwrStation, MatchupMatrixStation, ScoreboardStation } from "@/componen
 import { VolleyOSHub } from "@/components/VolleyOSHub";
 import { matchupMatrix } from "@/lib/local-engines";
 import { MODULE_BY_SLUG } from "@/lib/modules";
+import { WHATSAPP_URL } from "@/lib/payment-config";
 import { proDeviceId } from "@/lib/pro-entitlement";
 import { generateBatchClubLicenses, generateProLicenseToken, verifyProLicenseToken } from "@/lib/security-hardening";
 import { getActiveLicenseSummary } from "@/lib/pro-entitlement";
@@ -130,7 +131,7 @@ describe("v11.0.5 Paywall & Editable Inputs", () => {
     // WhatsApp rail opens the Creator chat with the pre-filled order.
     fireEvent.click(screen.getByTestId("paywall-method-whatsapp_direct"));
     const orderHref = screen.getByTestId("paywall-whatsapp-order-btn").getAttribute("href") ?? "";
-    expect(orderHref.startsWith("https://wa.me/5493874661269?text=")).toBe(true);
+    expect(orderHref.startsWith(`${WHATSAPP_URL}?text=`)).toBe(true);
     expect(decodeURIComponent(orderHref)).toContain("VOS-DEV-");
     expect(screen.getByTestId("paywall-copy-order-btn")).toBeTruthy();
   });

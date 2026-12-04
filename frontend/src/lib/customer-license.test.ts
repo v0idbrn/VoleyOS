@@ -28,8 +28,8 @@ afterEach(() => {
 
 describe("payment endpoints", () => {
   it("ships the production WhatsApp, MP and Ko-fi endpoints", () => {
-    expect(WHATSAPP_NUMBER).toBe("+5493874661269");
-    expect(WHATSAPP_URL).toBe("https://wa.me/5493874661269");
+    expect(WHATSAPP_NUMBER).toMatch(/^\+\d{10,15}$/);
+    expect(WHATSAPP_URL).toBe(`https://wa.me/${WHATSAPP_NUMBER.slice(1)}`);
     expect(MP_ALIAS).toBe("unfrgvnn.dead");
     expect(KOFI_URL).toBe("https://ko-fi.com/unfrgvnn");
   });

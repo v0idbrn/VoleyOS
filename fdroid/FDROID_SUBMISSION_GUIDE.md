@@ -49,6 +49,3 @@ that artifact is always deleted from GitHub Actions before merging).
 - Creator-only builds (`voleyos-creator-unlocked-apk` artifacts) are private and
   purged from CI after verification.
 - Tags are built by both the main and tag workflows; both must be green.
-
-> Third-party product, format and organisation names are trademarks of their
-> owners, used here only as factual references; no endorsement is implied.

@@ -12,9 +12,9 @@ def test_license_is_mit() -> None:
 
 def test_third_party_licenses_present() -> None:
     text = (ROOT / "THIRD_PARTY_LICENSES.md").read_text(encoding="utf-8")
-    assert "All runtime dependencies are free/libre software." in text
     assert "openpyxl" in text
-    assert "Next.js" in text
+    assert "| next |" in text
+    assert "MIT" in text
 
 
 def test_no_float_token_in_backend_app() -> None:

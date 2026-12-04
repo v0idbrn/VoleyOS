@@ -2,13 +2,13 @@ VolleyOS is the offline-first operating system for volleyball. Sixty-one modules
 
 WHAT YOU GET
 • 5-Frame Lab: measure jump height and attack mechanics with physics, not guesswork.
-• 5-1 Board: validate every rotation R1-R6 against the FIVB overlap rule at serve contact.
+• 5-1 Board: validate every rotation R1-R6 against the international overlap rule at serve contact.
 • 3-Click Scouting: type or dictate a play, get side-out by rotation and a 3x3 heatmap.
 • Live Scoreboard: indoor scoring with automatic rotation, set/match logic, undo/redo and keyboard hotkeys.
 • Tournament: standings with 3-2-1-0 points and set/point ratios.
 • Pickup Balancer: fair teams with one setter each, plus king-of-the-court queue.
-• OBS Overlay: transparent browser source with set point and match point banners.
-• Pocket VAR: plain-language rule checks with FIVB citations and a coin toss.
+• Stream Overlay: transparent browser source with set point and match point banners.
+• Pocket VAR: plain-language rule checks with rule citations and a coin toss.
 • Beach: 21/15 scoring, side switches every 7/5 points, server tracking.
 • Volleycards: hexagonal player radar with spike and block reach.
 • Attack Tempo: 1st, 2nd, pipe and 3rd tempo windows in milliseconds.
@@ -16,20 +16,20 @@ WHAT YOU GET
 • Block Shadow: shadow cone, defender ejection and court coverage.
 • Seam Radar: receiver seam owner, priority and a drill to close the gap.
 • Setter IQ: R1-R6 distribution, 0-100 unpredictability and pass-quality bias.
-• Lineup Slip: FIVB I-VI sheet with pairs three positions apart and libero windows.
+• Lineup Slip: I-VI sheet with pairs three positions apart and libero windows.
 • Integrity Seal: HMAC-SHA256 over canonical JSON to detect altered match sheets.
 • .volleyos Capsule: export and import boards, rosters and tournaments with a SHA-256 checksum.
-• Referee Console: FIVB 21 cards, automatic escalation, 8 s serve timer and whistle audio.
+• Referee Console: 21 referee cards, automatic escalation, 8 s serve timer and whistle audio.
 • Substitution Tracker: six subs per set, position-bound pairs and exceptional injury.
-• Court Split: exact-cent pickup costs, deposits, refunds and a WhatsApp text.
+• Court Split: exact-cent pickup costs, deposits, refunds and a chat-ready text.
 • Fan Companion: eight referee gestures explained and fan trivia with ranks.
 • Setter Signals: seven gestures, six plays and collision detection.
 • MVP Awards: MVP, Wall, Lock, Sniper, Builder and Ice on a sealed share card.
-• Timeout Chalkboard: 30 s FIVB timer, two tactical cues and a 9x18 m stroke board.
+• Timeout Chalkboard: 30 s set timer, two tactical cues and a 9x18 m stroke board.
 • Momentum Coach: six-rally windows with timeout calls for runs and stalls.
 • Captain Draft: snake A-B-B-A order, 2-4 captains and a department audit.
 • Roster Pass: 6-14 players, up to two liberos, unique numbers, captain and libero checks.
-• Equipment Inspector: FIVB net heights, side tolerance, indoor/beach pressure and ball stacking.
+• Equipment Inspector: net heights, side tolerance, indoor/beach pressure and ball stacking.
 • Match Poster: escaped SVG posters at 1080x1920 and 1080x1080 with themes and an HMAC seal.
 - Serve Radar: initial speed, serve class and receiver reaction margin.
 - 6x6 Matchup Matrix: best and worst starting rotation.

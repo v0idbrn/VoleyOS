@@ -1,4 +1,5 @@
 import { getDeviceInstallId } from "./creator-unlock";
+import { WHATSAPP_NUMBER } from "./payment-config";
 import { verifyProLicenseToken } from "./security-hardening";
 import type { Locale } from "./local-engines";
 
@@ -51,8 +52,7 @@ export const CREATOR_MP_ALIAS = "unfrgvnn.dead";
 export const CREATOR_KOFI_URL = "https://ko-fi.com/unfrgvnn";
 export const CREATOR_KOFI_HANDLE = "unfrgvnn";
 /** 📲 WhatsApp number (E.164 digits, no `+`) used for direct order coordination. */
-export const CREATOR_WHATSAPP_NUMBER = "5493874661269";
-export const CREATOR_WHATSAPP_DISPLAY = "+54 9 387 466-1269";
+export const CREATOR_WHATSAPP_NUMBER = WHATSAPP_NUMBER.slice(1);
 export const CREATOR_WHATSAPP_URL = `https://wa.me/${CREATOR_WHATSAPP_NUMBER}`;
 
 export type ProCurrency = "USD" | "ARS" | "BRL" | "EUR";
@@ -211,14 +211,14 @@ export const PRO_PAYMENT_METHODS: ProPaymentMethod[] = [
   {
     id: "whatsapp_direct",
     label: {
-      es: "📲 Acordar por WhatsApp (+54 9 387 466-1269)",
-      en: "📲 Arrange over WhatsApp (+54 9 387 466-1269)",
-      pt: "📲 Combinar por WhatsApp (+54 9 387 466-1269)",
+      es: `📲 Acordar por WhatsApp (+${CREATOR_WHATSAPP_NUMBER})`,
+      en: `📲 Arrange over WhatsApp (+${CREATOR_WHATSAPP_NUMBER})`,
+      pt: `📲 Combinar por WhatsApp (+${CREATOR_WHATSAPP_NUMBER})`,
     },
     rail: {
-      es: "WhatsApp +54 9 387 466-1269",
-      en: "WhatsApp +54 9 387 466-1269",
-      pt: "WhatsApp +54 9 387 466-1269",
+      es: `WhatsApp +${CREATOR_WHATSAPP_NUMBER}`,
+      en: `WhatsApp +${CREATOR_WHATSAPP_NUMBER}`,
+      pt: `WhatsApp +${CREATOR_WHATSAPP_NUMBER}`,
     },
     currencies: ["ARS", "USD", "BRL", "EUR"],
   },
@@ -289,7 +289,7 @@ export function buildLicenseOrderMessage(options: {
   ].join("\n");
 }
 
-/** `https://wa.me/5493874661269?text=<order message>` — opens the Creator chat. */
+/** `https://wa.me/<digits>?text=<order message>` — opens the Creator chat. */
 export function buildWhatsAppOrderUrl(options: {
   planId: ProPlanId;
   currency: ProCurrency;

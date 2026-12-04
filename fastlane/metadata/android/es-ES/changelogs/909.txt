@@ -1,3 +1,3 @@
 Versi�n v9.0.9 "EDICI�N TITAN — UI RESTAURADA".
 - Interfaz restaurada a la versi�n v7.1.0: desplazamiento, tarjetas, navegaci�n de 5 pesta�as y rejilla de m�dulos funcionando sin problemas.
-- Cat�logo expandido a 60 m�dulos sin conexi�n: planilla FIVB, telestrador de video, animador de jugadas, mapa de calor, nutrici�n de torneo, prehab de lesiones, comandante de tie-break, arquitecto de llaves, deck de sponsors, cara a cara y reflejo perif�rico.
+- Cat�logo expandido a 60 m�dulos sin conexi�n: planilla , telestrador de video, animador de jugadas, mapa de calor, nutrici�n de torneo, prehab de lesiones, comandante de tie-break, arquitecto de llaves, deck de sponsors, cara a cara y reflejo perif�rico.

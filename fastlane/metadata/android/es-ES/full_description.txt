@@ -2,31 +2,31 @@ VolleyOS es el sistema operativo offline-first del vóley. 61 módulos que funci
 
 QUÉ INCLUYE
 • Laboratorio 5 Fotogramas: medí salto y mecánica de remate con física, no con intuición.
-• Pizarra 5-1: validá cada rotación R1-R6 contra la regla FIVB de solapamiento al golpe de saque.
+• Pizarra 5-1: validá cada rotación R1-R6 contra la regla de solapamiento al golpe de saque.
 • Scouting en 3 Clics: escribí o dictá la jugada y obtené side-out por rotación y mapa de calor 3x3.
 • Marcador en Vivo: puntos indoor con rotación automática, lógica de sets y partido, deshacer/rehacer y atajos.
 • Torneo: tablas con puntos 3-2-1-0 y coeficientes de sets y tantos.
 • Armado de Equipos: equipos parejos con un armador cada uno y cola de rey de la cancha.
-• Overlay OBS: fuente de navegador transparente con banners de set point y match point.
-• VAR de Bolsillo: chequeos de reglas en lenguaje claro con citas FIVB y sorteo inicial.
+• Overlay de stream: fuente de navegador transparente con banners de set point y match point.
+• VAR de Bolsillo: chequeos de reglas en lenguaje claro con citas de reglamento y sorteo inicial.
 • Monitor ACWR: carga aguda:crónica de saltos con zonas de fatiga y riesgo.
 • Sombra de Bloqueo: cono de sombra, expulsión de defensores y cobertura de cancha.
 • Radar de Costuras: dueño de la costura, prioridad y drill para cerrar el hueco.
 • Setter IQ: distribución R1-R6, imprevisibilidad 0-100 y sesgo por calidad de pase.
-• Boleta FIVB I-VI: pares a tres posiciones y ventanas exactas del líbero.
+• Boleta I-VI: pares a tres posiciones y ventanas exactas del líbero.
 • Sello de Integridad: HMAC-SHA256 sobre JSON canónico para detectar actas alteradas.
 • Cápsula .volleyos: exportá e importá pizarras, planteles y torneos con checksum SHA-256.
-• Consola de árbitro: tarjetas FIVB 21, escalado automático, 8 s de saque y silbato.
+• Consola de árbitro: 21 tarjetas del árbitro, escalado automático, 8 s de saque y silbato.
 • Control de cambios: seis por set, pares atados por posición y lesión excepcional.
-• Vaquita de cancha: costos al centavo, señas, devoluciones y texto de WhatsApp.
+• Vaquita de cancha: costos al centavo, señas, devoluciones y texto listo para el chat.
 • Compañero de tribuna: ocho gestos arbitrales y trivia con rangos.
 • Señas del armador: siete gestos, seis jugadas y detección de colisiones.
 • Premios MVP: MVP, Muro, Candado, Francotirador, Albañil y Sangre Fría sellados.
-• Pizarra de tiempo muerto: reloj FIVB de 30 s, dos consignas y cancha de 9x18 m.
+• Pizarra de tiempo muerto: reloj de 30 s, dos consignas y cancha de 9x18 m.
 • Coach de momentum: ventanas de seis rallies con llamados por racha o estancamiento.
 • Draft de capitanes: orden serpentina A-B-B-A, 2-4 capitanes y auditoría por departamento.
 • Pase de plantilla: 6-14 jugadores, hasta dos líberos, dorsales únicos y control de capitán.
-• Inspector de equipo: alturas FIVB de red, tolerancia por lado, presión indoor/playa y apilado de balones.
+• Inspector de equipo: alturas de red, tolerancia por lado, presión indoor/playa y apilado de balones.
 • Póster de partido: SVG escapado en 1080x1920 y 1080x1080 con temas y sello HMAC.
 - Radar de saque: velocidad inicial, clase de saque y margen de reacción.
 - Matriz de matchup 6x6: mejor y peor rotación inicial.

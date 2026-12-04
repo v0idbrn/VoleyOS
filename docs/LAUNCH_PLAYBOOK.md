@@ -55,7 +55,7 @@ Set `NEXT_PUBLIC_API_BASE` to the API URL when the export UI is wired.
 
 Docker: `docker build -f frontend/Dockerfile -t volleyos-web . && docker run -p 3000:3000 volleyos-web`.
 
-F-Droid build: `NEXT_PUBLIC_BUILD_TARGET=fdroid` hides Cloud Pro and produces the
+open-source store build: `NEXT_PUBLIC_BUILD_TARGET=fdroid` hides Cloud Pro and produces the
 offline-only bundle. The Android wrapper and store submission are described in
 `docs/FDROID_SUBMISSION_GUIDE.md`. GitHub Actions builds and signs `voleyos-universal.apk` on every `v*` tag and attaches it to the release.
 
@@ -74,13 +74,13 @@ offline-only bundle. The Android wrapper and store submission are described in
 
 The API exposes an HMAC webhook, not a checkout provider integration.
 
-1. Create Stripe Payment Links for Pase Express ($7), DT & Club Pro ($19) and
+1. Create card processor Payment Links for Pase Express ($7), DT & Club Pro ($19) and
    Torneo Cloud ($29).
 2. Replace the `mailto:` targets in `VolleyOSHub` pricing with those links.
-3. Create a Stripe webhook for `payment_intent.succeeded` pointing at
+3. Create a card processor webhook for `payment_intent.succeeded` pointing at
    `https://api.volleyos.app/api/v1/jobs/webhook/payment`.
-4. Stripe signs with its own scheme; bridge it with a small function that
-   verifies Stripe and re-signs the raw JSON with
+4. card processor signs with its own scheme; bridge it with a small function that
+   verifies card processor and re-signs the raw JSON with
    `X-VolleyOS-Signature = HMAC-SHA256(raw_body, PAYMENT_WEBHOOK_SECRET)`.
    Payload: `{"event":"paid","job_id":"<job>"}`. Accepted events:
    `paid`, `payment.succeeded`, `payment_completed`.
@@ -92,7 +92,7 @@ The API exposes an HMAC webhook, not a checkout provider integration.
 ## 6. Privacy and legal
 
 - No analytics, telemetry, ads or third-party SDKs are loaded. Keep it that way.
-- `/es|en|pt/legal/{terms,privacy,disclaimer,trademarks}` are live; update the
+- `/es|en|pt/legal/<doc>` are live; update the
   contact address and jurisdiction before launch.
 - API responses must keep `no-store`, `nosniff`, `DENY`, `no-referrer`.
 - Add a real support address to the footer and legal pages.
@@ -104,8 +104,8 @@ The API exposes an HMAC webhook, not a checkout provider integration.
 - [ ] Production smoke: `/es/`, `/en/`, `/pt/`, one guide page, one legal page,
       `/overlay/tv/` (noindex), `/sitemap.xml`, `/robots.txt`.
 - [ ] Search Console sitemap submitted; no `__next_error__` pages.
-- [ ] Stripe test payment unlocks a real download end to end.
-- [ ] F-Droid metadata and `.fdroid.yml` reviewed by a maintainer.
+- [ ] card processor test payment unlocks a real download end to end.
+- [ ] open-source store metadata and `.fdroid.yml` reviewed by a maintainer.
 - [ ] README, HANDOFF and QA_REPORT reflect the shipped commit.
 - [ ] Tag `v5.0.0` and verify the Android APK workflow attaches `voleyos-universal.apk`.
 
@@ -123,6 +123,3 @@ The API exposes an HMAC webhook, not a checkout provider integration.
 - API 5xx rate, job creation volume, 402 -> 200 conversion, download failures.
 - Web: Core Web Vitals, 404s in Search Console, install events from the manifest.
 - Privacy: confirm no third-party requests appear in the browser network panel.
-
-> Third-party product, format and organisation names are trademarks of their
-> owners, used here only as factual references; no endorsement is implied.

@@ -14,15 +14,15 @@
 
 [![Download APK](https://img.shields.io/badge/APK-voleyos--universal.apk-FF3B5C?style=for-the-badge&logo=android)](https://github.com/v0idbrn/VoleyOS/releases/latest/download/voleyos-universal.apk)
 
-APK universal assinado, construído pelo GitHub Actions a cada tag `v*`. Android 7.0+ (minSdk 24), trilíngue, offline primeiro, sem contas e sem telemetria. Pronto para F-Droid.
+APK universal assinado, construído pelo GitHub Actions a cada tag `v*`. Android 7.0+ (minSdk 24), trilíngue, offline primeiro, sem contas e sem telemetria. Pronto para lojas livres.
 
 ## 🆕 Novidades da v11.0.0 — Ultimate Overhaul
 
-- **🚀 WhatsApp → Quadra em 20s**: cole a lista no 🍻 Picadito, toque em `⚖️ Balancear` e o MMR local forma duas equipes parelhas com ordem de banco; `🚀 Enviar Equipes` abre a ⏱️ Quadra carregada.
+- **🚀 Chat do grupo → Quadra em 20s**: cole a lista no 🍻 Picadito, toque em `⚖️ Balancear` e o MMR local forma duas equipes parelhas com ordem de banco; `🚀 Enviar Equipes` abre a ⏱️ Quadra carregada.
 - **🏐 Dock vertical**: dock primário de 4 botões (Desfazer · Áudio · Modo Mesa · Mais), 🎯 Modo Foco, tema OLED puro `#000000` e scout de 4 níveis (N0 pontos → N3 consola `.DVW` pro).
-- **⚡ Tag rápido → .DVW** com swipe pad de 4 direções e 🎙️ ditado por voz gerando códigos DataVolley reais (`*14AH#`, `*05A#`, `=`…).
-- **🦺 Auto-Líbero inteligente** troca o líbero pelos centrais na zona de trás sem gastar substituições; validador de sobreposição 5-1 FIVB e classificação de triangulares.
-- **🏁 Hub de encerramento**: resumo WhatsApp, votos MVP/Mufa no MMR (±5), La Vaquita 2.0 com cobranças e cartão PNG Obsidian & Crimson.
+- **⚡ Tag rápido → .DVW** com swipe pad de 4 direções e 🎙️ ditado por voz gerando códigos de scouting reais (`*14AH#`, `*05A#`, `=`…).
+- **🦺 Auto-Líbero inteligente** troca o líbero pelos centrais na zona de trás sem gastar substituições; validador de sobreposição 5-1 e classificação de triangulares.
+- **🏁 Hub de encerramento**: resumo de chat, votos MVP/Mufa no MMR (±5), La Vaquita 2.0 com cobranças e cartão PNG carmim sobre preto.
 - **📊 K1% · K2% · Side-Out% ao vivo**, ⚖️ O Juiz, cartão de diagnóstico, 3 chaves da partida, zero NaN.
 - **🧭 3 caminhos de lançamento rápido e 8 estações de navegação sobre os 61 módulos, 🧪 selos beta.**
 - **🔒 Zero telemetria: sem PostHog, sem session replay, 100% offline.**
@@ -31,7 +31,7 @@ APK universal assinado, construído pelo GitHub Actions a cada tag `v*`. Android
 ## 🆕 Novidades da v10.3.0 - Modo Mesa e Courtside
 
 - **📱 Modo Mesa apaisado**: vire o celular na ⏱️ Cancha (ou toque em `📱 Modo Mesa`) e a tela inteira vira um placar dividido 50/50 — placares gigantes com números tabulares que somam em um toque, nome do time + distintivo `🏐 SACA`, um `−1` em cada canto externo e um dock flutuante de 5 botões (Desfazer, Trocar de lado, Apito, Zerar 0-0, Sair). A rotação do Android é contínua (`configChanges`, sem reiniciar a Activity) e a tela nunca apaga no meio do rally.
-- **⌨️ Console Courtside DataVolley (Modo Pro)**: digite siglas como `*14AT#42B2` e leia em linguagem simples *antes* de apertar Enter, registre com uma tecla e importe / exporte arquivos `.dvw` reais — além de uma demo em 1 toque para testar sem arquivo.
+- **⌨️ Console Courtside de scouting (Modo Pro)**: digite siglas como `*14AT#42B2` e leia em linguagem simples *antes* de apertar Enter, registre com uma tecla e importe / exporte arquivos `.dvw` reais — além de uma demo em 1 toque para testar sem arquivo.
 - **⚠️ Linter de erros de rally**: marca duplas recepções, ataques bloqueados sem bloqueio adversário, atacantes da linha de trás na zona frontal e rotações desalinhadas, ao vivo.
 - **🎬 Playlists de clips no telestrator**: clips com marcação de tempo filtráveis por jogador (`#`), habilidade (`S/R/E/A/B/D`) e rotação (`P1..P6`), com edição inline de cada código.
 - **💾 UX à prova de Reddit**: a partida persiste sozinha ao recarregar, atalhos de PC `A/L/Z/S/C/M`, `📋 Copiar Resumen` para copiar o placar e nenhuma divisão pode renderizar `NaN%`.
@@ -58,9 +58,9 @@ APK universal assinado, construído pelo GitHub Actions a cada tag `v*`. Android
 ## 🆕 Novidades da v10.0.0 — Edição Olympus Titan
 
 - **🛡️ Cofre à prova de falhos e manipulação**: motor IndexedDB de 500 MB acima do teto de 5 MB do WebView, partidas da Minha Temporada encadeadas por Merkle, exportações `.vos` com AES-256-GCM e um relógio monotônico que rejeita viagem no tempo de licenças.
-- **🥊 Micro-scout ao vivo**: marque cada ponto em um toque (ataque/bloqueio/ace/toque/erro do rival) na ⏱️ Cancha e ganhe um box score R1–R6 estilo DataVolley — K1 de side-out, K2 de break-point, eficiência de ataque, aces/bloqueios — mais um 🧠 alerta de rotação sangrando com a zona a cobrir ou o tempo a pedir.
+- **🥊 Micro-scout ao vivo**: marque cada ponto em um toque (ataque/bloqueio/ace/toque/erro do rival) na ⏱️ Cancha e ganhe um box score R1–R6 estilo scouting — K1 de side-out, K2 de break-point, eficiência de ataque, aces/bloqueios — mais um 🧠 alerta de rotação sangrando com a zona a cobrir ou o tempo a pedir.
 - **🗺️ Zero digitação dupla**: as coordenadas dos seus remates marcados alimentam sozinhas o Mapa de Calor de Remates, para um relatório completo no fim da partida.
-- **📺 Overlay de TV estilo VNL/ESPN** em `/tv`: chips set a set, placar ao vivo da sala/malha e parâmetros para OBS Browser Source `?chroma=1` (verde EBU `#00B140`) e `?clean=1` (sem controles).
+- **📺 Overlay de TV** em `/tv`: chips set a set, placar ao vivo da sala/malha e parâmetros de browser source `?chroma=1` (verde EBU `#00B140`) e `?clean=1` (sem controles).
 - **🔑 Malha de banco com PIN**: o hotspot da quadra sem dados trava `/state` atrás de um PIN de 4 dígitos; os celulares do banco escaneiam um QR para o placar gigante travado em `http://<ip>:8765/?pin=NNNN` — 0 MB de internet.
 - **🔫 Radar de bola ao vivo**: arme na soltura, pare no portão e leia km/h com melhor/média e níveis PRO/ÉLITE/CLUBE/BASE em portões de 3 m, 9 m e 18 m.
 - **⚡ Teste de tempo de reação**: pad de estímulo à prova de largada errada (atraso 0,8–2,2 s, janela 80–1200 ms) com média/melhor/nota no Treino de Reflexos.
@@ -71,8 +71,8 @@ APK universal assinado, construído pelo GitHub Actions a cada tag `v*`. Android
 
 Grátis, 100% offline, sem contas, sem telemetria e sem anúncios — bancado pela comunidade.
 
-- ☕ Ko-fi: https://ko-fi.com/unfrgvnn
-- 💵 Alias Mercado Pago: `unfrgvnn.dead`
+- ☕ Doações: abra a folha de apoio no app.
+- 💵 Alias de transferência: aparece no app ao pagar.
 - 👑 Troque um código `VOS-CHIP` pelo selo dourado de patrocinador; os apoiadores aparecem nestes READMEs a cada release.
 
 ## Por que o VolleyOS existe
@@ -109,7 +109,7 @@ O app é um casco fixo `100dvh` com cara de Android. Na primeira abertura, um **
 
 ### 📋 Lousa
 
-- Valide formações **5-1 / 6-2 / 4-2** e faltas de rodízio FIVB contra o rodízio que está rodando.
+- Valide formações **5-1 / 6-2 / 4-2** e faltas de rodízio contra o rodízio que está rodando.
 - Anime uma sequência saque→transição→ataque em **3 fases** sobre a quadra SVG com seu time ativo.
 - Toque a origem do ataque, toque o destino, marque o resultado (`#` ataque, `!` em jogo, `=` bloqueado) e monte o **mapa de calor** das 9 zonas.
 - Use a calculadora de sombra de bloqueio para cobrir com duplo bloqueio e o lab de block-out para decidir mão abaixo ou cepilhar o bloqueio.
@@ -134,7 +134,7 @@ Oito ferramentas para o jogador do dia a dia, a um toque da barra do Início e d
 
 | Ferramenta | O que faz |
 | --- | --- |
-| 📋 Montador de Lista do WhatsApp | Cole a lista do grupo, defina o limite, promova a fila quando alguém cai fora e copie a lista atualizada ou o cartaz "falta 1". |
+| 📋 Montador de Lista do Chat | Cole a lista do grupo, defina o limite, promova a fila quando alguém cai fora e copie a lista atualizada ou o cartaz "falta 1". |
 | 🪇 Rodízio com Banco (7-10) | Gira as 6 zonas a cada saída de bola e entra o próximo do banco na posição I ou VI, com tabela de rodízios justa. |
 | 🎯 Limite de Saques Recreativo | Off / 3 / 5 saques seguidos no placar da rachinha, com aviso amigável quando um sacador segura o jogo. |
 | ⚖️ O Juiz da Rachinha | Resolve as 5 clássicas (pé na linha, mão dura, dedo, dois toques e rede) pelo observável acordado e a regra em 3 idiomas. |
@@ -198,7 +198,7 @@ Seis perfis, dez ou onze módulos cada. Cada entrada: para **que** serve e **com
 |---|--------|----------------|-----------|
 | 5 | Torneios Relâmpago (`tournament`) | Arma a copa e publica a tabela sem Excel. | Escolha times e formato; saia com calendário, classificação e movimentos de ranking. |
 | 21 | Racha da Quadra - Vaquinha (`court-split`) | Termina a briga de "quem paga o que" em três segundos. | Entre horas de quadra e tarifas locais por hora; saia com a racha por jogador no centavo. |
-| 25 | Lousa de Tempo Técnico (`timeout-chalkboard`) | Converte os 30 segundos de reunião em tática escrita. | Escolha o bloco tático com o timer FIVB rodando; exporte a lousa. |
+| 25 | Lousa de Tempo Técnico (`timeout-chalkboard`) | Converte os 30 segundos de reunião em tática escrita. | Escolha o bloco tático com o timer rodando; exporte a lousa. |
 | 26 | Coach de Momentum (`momentum-coach`) | Lê o momento e indica apertar o saque ou pedir tempo. | Logue os últimos ralis da janela de 6; saia com a decisão e os motivos. |
 | 27 | Draft Serpente (`captain-draft`) | Roda um picking em cobra que renderiza dois times justos. | Cole a lista de jogadores; saia com a ordem cobra e a auditoria prontas. |
 | 34 | Planejador de Treino (`practice-planner`) | Monta um treino de 60/90/120 minutos em blocos. | Escolha foco e duração; leia blocos com objetivos, exercícios e metas de pontos. |
@@ -213,22 +213,22 @@ Seis perfis, dez ou onze módulos cada. Cada entrada: para **que** serve e **com
 
 | # | Módulo | Para que serve | Como usar |
 |---|--------|----------------|-----------|
-| 16 | Boleta FIVB I-VI (`lineup-slip`) | Previne erros de boleta e janelas de líbero tortas. | Entre os 6 titulares I–VI; a boleta valida e imprime com a janela do líbero. |
+| 16 | Boleta I-VI (`lineup-slip`) | Previne erros de boleta e janelas de líbero tortas. | Entre os 6 titulares I–VI; a boleta valida e imprime com a janela do líbero. |
 | 17 | Selo Criptográfico Antifraude (`integrity-seal`) | Prova que uma súmula não foi tocada após assinada. | Assine JSON canônico com HMAC-SHA256; verifique depois em uma chamada. |
-| 19 | Console de Árbitro e Apito (`referee-console`) | Fala os 21 cartões FIVB do bolso. | Escolha o evento; leia cartão, gesto e redação formal. |
+| 19 | Console de Árbitro e Apito (`referee-console`) | Fala os 21 cartões do árbitro do bolso. | Escolha o evento; leia cartão, gesto e redação formal. |
 | 28 | Passe de Elenco (`roster-pass`) | Audita um elenco contra as regras de 12 jogadores. | Cole o elenco; saia com checagens de capitão/líbero e o passe. |
 | 29 | Inspetor de Rede e Bola (`equipment-inspector`) | Certifica altura de rede e pressão de bola dentro de tolerância. | Entre os valores medidos; saia com passa/falha contra as tolerâncias oficiais. |
 | 36 | Passaporte de Carreira (`player-career`) | Entrega um dossiê de progressão pronto pro clube. | Note os 5 eixos contra referências; saia com índice 0-100 e a próxima melhoria. |
-| 43 | Ranking ELO / FIVB (`elo-ranking`) | Ranqueia times ponderando margem, não só vitória. | Entre ratings e resultado; leia os ratings novos passo a passo. |
+| 43 | Ranking ELO (`elo-ranking`) | Ranqueia times ponderando margem, não só vitória. | Entre ratings e resultado; leia os ratings novos passo a passo. |
 | 48 | Sincronia QR Sem Conexão (`qr-sync`) | Clona estado entre celulares sem rede alguma. | Escolha payload e tamanho de matriz; escaneie a matriz SVG assinada com os dois aparelhos offline. |
-| 50 | Súmula FIVB (`fivb-escoresheet`) | Produz uma súmula A4 com punições incluídas. | Entre sets (Bo3/Bo5), trocas, punições e assinaturas; imprima a súmula. |
+| 50 | Súmula | Produz uma súmula A4 com punições incluídas. | Entre sets (Bo3/Bo5), trocas, punições e assinaturas; imprima a súmula. |
 | 56 | Comandante de Tie-Break (`tiebreak-commander`) | Arbitra o set decisivo com calma em 14-14. | Entre placar e sacador; leia fase, aviso de troca de lado e a recomendação. |
 
 ### Torcida e Redes
 
 | # | Módulo | Para que serve | Como usar |
 |---|--------|----------------|-----------|
-| 7 | Overlay TV para OBS (`overlay`) | Alimenta o overlay do stream sem websockets. | Escolha tema e times; cole o SVG 1920x1080 no OBS. |
+| 7 | Overlay TV (`overlay`) | Alimenta o overlay do stream sem websockets. | Escolha tema e times; cole o SVG 1920x1080 no stream. |
 | 18 | Cápsula Universal .volleyos (`capsule-io`) | Move uma partida inteira entre aparelhos. | Exporte estado → cápsula → importe no outro aparelho; JSON selado. |
 | 22 | Parceiro de Torcida (`fan-companion`) | Trivia e prática de gestos de árbitro na arquibancada. | Logue jogadas; leia a linha de trivia e o gesto que falta aprender. |
 | 24 | Prêmios MVP de Quadra (`mvp-awards`) | Entrega prêmios pós-jogo à prova de trapaça. | Note o jogo; saia com artilheiro, melhor bloqueador e melhor defensor com token selado. |
@@ -245,7 +245,7 @@ Seis perfis, dez ou onze módulos cada. Cada entrada: para **que** serve e **com
 - **Frontend:** Next.js App Router + TypeScript estrito (zero `: any`), Tailwind, Zod, Vitest; 61 espelhos TS dos 61 motores Python.
 - **Android:** Gradle, AGP 8.5.2, JDK 17; WebView endurecida; bridge JS para anotar por volume, navegação voltar e tela de ginásio; `screenOrientation="user"` por todo lado, sempre respeitando o bloqueio de rotação do celular.
 - **Segurança:** CSP e cabeçalhos rígidos de privacidade (`no-store`, `nosniff`, `no-referrer`, anti-framing DENY), teto de corpo 256 KiB, 120 req/min/IP, saneamento de XSS e injeção de fórmula, selos de integridade HMAC-SHA256.
-- **Build dual:** `NEXT_PUBLIC_BUILD_TARGET=cloud|fdroid` compila o mesmo código pro Cloud Pro comercial e a versão livre F-Droid.
+- **Build dual:** `NEXT_PUBLIC_BUILD_TARGET=cloud|fdroid` compila o mesmo código pro Cloud Pro comercial e a versão livre.
 - **Chave Creator:** só o digest SHA-256 viaja na build pública; a chave mestra crua nunca sai de GitHub Secrets nem da sua máquina.
 
 ### Builds duais de APK
@@ -318,6 +318,4 @@ cd frontend && npm run typecheck && npm run test && npm run build
 
 ## Licença
 
-MIT (ver `LICENSE`). Amigável ao F-Droid: sem rastreamento, sem SDKs proprietários, sem telemetria. O White-Label comercial roda sob contrato apartado - o core aberto continua aberto.
-
-Nomes de terceiros (regras de entidades oficiais, formatos de scouting, serviços de streaming e pagamento) são marcas de seus respectivos titulares e são usados apenas como referência factual de compatibilidade; não implicam afiliação nem endosso.
+MIT (ver `LICENSE`). Amigável a lojas livres: sem rastreamento, sem SDKs proprietários, sem telemetria. O White-Label comercial roda sob contrato apartado - o core aberto continua aberto.

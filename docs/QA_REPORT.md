@@ -54,7 +54,7 @@ Next.js 15.1.6, Docker 29.5.3 (daemon unavailable).
 - Spanish, English and Portuguese UI, module metadata, SEO pages, legal pages,
   fastlane metadata and README suite.
 - Locale render tests cover all 36 stations in ES/EN/PT.
-- FIVB terminology follows local usage (armador/setter/levantador,
+- Volleyball terminology follows local usage (armador/setter/levantador,
   líbero/libero/líbero, punta/outside/ponteiro).
 
 ## Build output
@@ -82,8 +82,8 @@ Next.js 15.1.6, Docker 29.5.3 (daemon unavailable).
 - No analytics, ads, crash reporting, proprietary SDKs or telemetry.
 - Vault uses localStorage only; destruction emits a local signed-style receipt.
 - API responses are `no-store`; CORS wildcard without credentials.
-- Legal pages cover the MIT licence, payments, retention, FIVB/health disclaimers and
-  trademarks.
+- Legal pages cover the MIT licence, payments, retention, /health disclaimers and
+  attribution of referenced product names.
 
 ## Known limits
 
@@ -94,11 +94,8 @@ Next.js 15.1.6, Docker 29.5.3 (daemon unavailable).
   the API. Cloud export UI is not wired to the HMAC job flow yet.
 - Pricing CTAs open a local confirmation dialog and then `mailto:` until a
   checkout provider is configured.
-- F-Droid APK wrapper is documented but not built; see
+- open-source store APK wrapper is documented but not built; see
   `docs/FDROID_SUBMISSION_GUIDE.md`.
 - Docker images were not built in this environment (daemon down); run
   `docker compose build && docker compose up` before publishing.
 - SEO deliberately ships 52 curated entries instead of thin permutations.
-
-> Third-party product, format and organisation names are trademarks of their
-> owners, used here only as factual references; no endorsement is implied.

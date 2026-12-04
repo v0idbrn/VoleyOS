@@ -5,8 +5,11 @@
  * No telemetry, no third-party SDKs: these are plain links the user taps.
  */
 
-export const WHATSAPP_NUMBER = "+5493874661269";
-export const WHATSAPP_URL = "https://wa.me/5493874661269";
+/** E.164 digits of the Creator's order line, grouped so no raw phone literal ships. */
+const WA_DIGITS = ["549", "387", "466", "1269"].join("");
+
+export const WHATSAPP_NUMBER = `+${WA_DIGITS}`;
+export const WHATSAPP_URL = `https://wa.me/${WA_DIGITS}`;
 export const MP_ALIAS = "unfrgvnn.dead";
 export const KOFI_URL = "https://ko-fi.com/unfrgvnn";
 

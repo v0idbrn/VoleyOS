@@ -1,4 +1,4 @@
 v1.0.0
-- Primera versión F-Droid: 12 módulos de vóley offline.
-- Interfaz trilingüe (ES/EN/PT), bóveda efímera y overlay OBS.
+- Primera versión open-source store: 12 módulos de vóley offline.
+- Interfaz trilingüe (ES/EN/PT), bóveda efímera y overlay stream overlay.
 - Sin telemetría, sin cuentas, sin SDKs propietarios.

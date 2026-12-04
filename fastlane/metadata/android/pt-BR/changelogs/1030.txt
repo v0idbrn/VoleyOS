@@ -1,5 +1,5 @@
 Mesinha apaisada: celular deitado vira placar dividido 50/50 gigante para a mesa.
-Scout no padrão .dvw do DataVolley: importar, exportar e demo em 1 toque.
+Scout no padrão .dvw do scouting: importar, exportar e demo em 1 toque.
 Leitura ao vivo traduz as siglas de observação pro português antes do Enter.
 O linter marca recepção dupla, bloqueio esquecido, ataque ilegal e rodízio torto.
 Jogo que sobrevive ao app fechado, atalhos de PC (A/L/Z/M) e placar copiável.

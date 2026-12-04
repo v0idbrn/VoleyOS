@@ -24,21 +24,21 @@
 - TS mirrors of all 12 engines in `frontend/src/lib/local-engines.ts`; modules,
   samples, i18n (ES/EN/PT), ephemeral localStorage vault with signed-style receipt.
 - `VolleyOSHub`: hero, profile filters, 12 interactive station cards (SVG court,
-  radar hex, heatmap, OBS preview), Cloud Pro pricing, FOSS/Cloud badge,
-  language switcher, privacy footer. `/overlay/tv` transparent OBS demo.
+  radar hex, heatmap, stream overlay preview), Cloud Pro pricing, FOSS/Cloud badge,
+  language switcher, privacy footer. `/overlay/tv` transparent stream overlay demo.
 - 19 vitest tests green; `tsc --noEmit`, `next build` (SSG es/en/pt) pass; 0 `: any`.
 - Root `/` renders the Spanish hub with canonical to `/es/` (redirect() broke SSG).
 
 ## Sprint 5 - legal pages
-- `/es|en|pt/legal/{terms,privacy,disclaimer,trademarks}` (12 SSG routes).
+- `/es|en|pt/legal/<doc>` for terms, privacy, disclaimer and attribution (12 SSG routes).
 - Content covers MIT licence, HMAC paywall, ephemeral vault, Cloud data retention,
-  FIVB/VAR/health disclaimers and third-party trademark attribution.
+  /VAR/health disclaimers and attribution of referenced product names.
 - 21 vitest tests green.
 
-## Sprint 6 - F-Droid, PWA, store metadata
+## Sprint 6 - open-source store, PWA, store metadata
 - PWA: 192/512/maskable icons + apple touch + favicon, installable manifest with
   shortcuts, offline service worker (shell precache, API bypass), auto-register.
-- F-Droid: `.fdroid.yml` template, `docs/FDROID_SUBMISSION_GUIDE.md`, fastlane
+- open-source store: `.fdroid.yml` template, `docs/FDROID_SUBMISSION_GUIDE.md`, fastlane
   metadata (title/description/changelog) in en-US, es-ES, pt-BR, FUNDING.yml.
 - 23 vitest tests green.
 
@@ -67,15 +67,15 @@
   `docker compose config` validates; build before publishing.
 
 ## Sprint 9 - launch
-- `docs/LAUNCH_PLAYBOOK.md`: preflight, Docker/Render deploy, DNS, Stripe HMAC
-  bridge, F-Droid, privacy checks, launch checklist, rollback, monitoring.
+- `docs/LAUNCH_PLAYBOOK.md`: preflight, Docker/Render deploy, DNS, card processor HMAC
+  bridge, open-source store, privacy checks, launch checklist, rollback, monitoring.
 - `README.md`: Docker quick start, API surface, docs index and v1.0.0 status.
 - Skip link to stations for keyboard users; focus-visible styles preserved.
 - Final gates: 202 backend tests, 25 frontend tests, 140 static pages.
 - Published to https://github.com/v0idbrn/VoleyOS and tagged `v1.0.0`.
 
 ## Sprint 10 - engines 13-18
-- `rules.py`: FIVB court/jump bounds, set closure and score validation.
+- `rules.py`: court/jump bounds, set closure and score validation.
 - New Decimal engines: `block_shadow`, `seam_radar`, `setter_iq`, `lineup_slip`,
   `integrity_seal`, `capsule_io`.
 - Dispatcher, demos and catalog expanded to 18 modules; health reports 18.
@@ -100,7 +100,7 @@
 ## Sprint 13 - frontend v2
 - TS mirrors of all six new engines in `local-engines.ts`.
 - 18 module metadata entries, six interactive stations (shadow cone, seam map,
-  setter bars, FIVB I-VI slip, seal verifier, `.volleyos` import/export).
+  setter bars, I-VI slip, seal verifier, `.volleyos` import/export).
 - Ctrl+K instant search, role filters, 18-module counter and ES/EN/PT render
   tests.
 - SEO facts for the six new modules; 40 curated entries, 151 sitemap URLs.
@@ -135,7 +135,7 @@
   non-live modules rejected.
 
 ## Sprint 18 - engines 19-24
-- New Decimal engines: `referee_console` (FIVB 21 cards, escalation, 8 s/30 s
+- New Decimal engines: `referee_console` ( 21 cards, escalation, 8 s/30 s
   timers), `substitution_tracker` (six per set, position-bound pairs, injury),
   `court_split` (exact-cent pickup, tournament profit), `fan_companion`
   (8 gestures, 5 trivia questions), `setter_signals` (7 gestures, 6 plays),
@@ -149,10 +149,10 @@
 - E2E: live room lifecycle, 24 demos, 24 rendered stations, 169 sitemap URLs.
 
 ## Sprint 19 - engines 25-30 and pro arena UX
-- New Decimal engines: `timeout_chalkboard` (30 s FIVB timer, two cues, 9x18 m
+- New Decimal engines: `timeout_chalkboard` (30 s set timer, two cues, 9x18 m
   strokes), `momentum_coach` (6-rally window, timeout calls), `captain_draft`
   (snake A-B-B-A, 2-4 captains, department audit), `roster_pass` (6-14 players,
-  two liberos, unique 1-99, captain != libero), `equipment_inspector` (FIVB net
+  two liberos, unique 1-99, captain != libero), `equipment_inspector` (net
   heights +/-2 cm, indoor/beach pressure, 21 cm ball stacking), `match_poster`
   (escaped 1080x1920 and 1080x1080 SVG, themes, HMAC seal).
 - Dispatcher, demos, catalog and health expanded to 30; profiles rebalanced to
@@ -243,7 +243,7 @@
 ## Current state
 - 60 Decimal engines + TS mirrors, FastAPI API with security shield, HMAC
   paywall and SQLite WAL live rooms, trilingual hub with 60 stations, static
-  export build, PWA/F-Droid metadata, Docker/Render/CI and Android APK CI.
+  export build, PWA/open-source store metadata, Docker/Render/CI and Android APK CI.
 - Android shell: agp 8.5.2 / jdk17, JNI-free JS bridge, gym screen activity,
   adaptive icon, volumes-based scoring and native copy/paste.
 - Known limits: no user auth, no live checkout provider, no WebSocket live
@@ -253,6 +253,3 @@
 
 Next: v8.0.0 release build, tag, GitHub Release, private creator APK and
 artifact cleanup. Then optionally account auth and WebSocket live rooms.
-
-> Third-party product, format and organisation names are trademarks of their
-> owners, used here only as factual references; no endorsement is implied.

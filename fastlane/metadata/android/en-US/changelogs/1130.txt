@@ -1,6 +1,6 @@
 v11.3.0 — Real checkout, real activation
-• 3 real payment rails: Mercado Pago, Ko-fi and WhatsApp checkout.
+• 3 real payment rails: payment provider, donations and chat checkout.
 • Prices in USD, ARS, BRL and EUR with a one-tap currency switch.
 • 5 plans: Tournament 7D, Player 30D, Coach Annual, Lifetime and the 5-device Club Pack.
-• Order ready with your Device ID: copy it or send it over WhatsApp.
+• Order ready with your Device ID: copy it or send it over chat.
 • Creators issue up to 5 Club licences in a single batch.

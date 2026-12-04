@@ -72,7 +72,7 @@ invalidates previously issued seals; re-sign archived sheets if needed.
 
 ## Data handling
 
-- The free/F-Droid build keeps data in `localStorage` and never calls the API.
+- The free/open-source store build keeps data in `localStorage` and never calls the API.
 - Cloud jobs are in-memory and disappear on restart. `DELETE` returns a signed
   UTC receipt and removes the job.
 - Back up only what you need; tournament sheets can contain minors' names.
@@ -82,10 +82,3 @@ invalidates previously issued seals; re-sign archived sheets if needed.
 We will not pursue legal action against researchers who act in good faith,
 avoid privacy violations and data destruction, and give us reasonable time to
 fix the issue before disclosure.
-
-## Third-party names
-
-Product, format and organisation names referenced in this policy and in the
-project documentation are trademarks of their respective owners. They are used
-only for factual reference (compatibility, file formats, official rules) and do
-not imply affiliation, sponsorship or endorsement.

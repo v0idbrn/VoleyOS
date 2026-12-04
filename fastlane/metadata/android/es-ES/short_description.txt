@@ -1,1 +1,1 @@
-Voleibol completo sin conexión: scout .dvw, árbitro, marcador en vivo y OBS.
+Voleibol completo sin conexión: scout, árbitro, marcador en vivo y overlay.

@@ -7,7 +7,7 @@ MIT licensed and welcomes code, translations, drills and bug reports.
 
 - Be respectful. Assume good faith. No harassment or discrimination.
 - Never commit secrets, real athlete data or proprietary SDKs.
-- Keep the free/F-Droid build offline: no telemetry, analytics or hidden network
+- Keep the free open-source build offline: no telemetry, analytics or hidden network
   calls.
 - Money, biomechanics and ratio maths in the backend use `Decimal` only. Never
   introduce binary floats in `backend/app/`.
@@ -67,7 +67,7 @@ Contracts checked by the suite:
 
 Every user-facing string must exist in Spanish, English and Portuguese. Use
 `t(locale, es, en, pt)` in components and `Record<Locale, string>` for data.
-Volleyball terminology should follow FIVB usage per language (for example
+Volleyball terminology should follow standard usage per language (for example
 `armador` / `setter` / `levantador`, `líbero` / `libero` / `líbero`).
 When you change docs, update `README.md`, `README.es.md` and `README.pt.md`.
 
@@ -88,6 +88,3 @@ vulnerabilities, follow `SECURITY.md` and use a private advisory instead.
 
 By contributing you agree that your work is released under the
 MIT License and that you have the right to submit it.
-
-Third-party product and organisation names are trademarks of their owners; use
-them only as factual references, never to claim affiliation or endorsement.

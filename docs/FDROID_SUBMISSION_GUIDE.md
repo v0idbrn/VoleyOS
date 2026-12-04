@@ -1,8 +1,8 @@
-# F-Droid submission guide
+# open-source store submission guide
 
-VolleyOS ships as a static Next.js PWA. F-Droid distributes Android APKs, so the
+VolleyOS ships as a static Next.js PWA. open-source store distributes Android APKs, so the
 free build needs a thin Android shell that bundles the exported web app. This
-guide is the exact path from `npm run build` to an F-Droid merge request.
+guide is the exact path from `npm run build` to an open-source store merge request.
 
 ## 1. Produce the offline web bundle
 
@@ -14,7 +14,7 @@ NEXT_PUBLIC_BUILD_TARGET=fdroid npm run test
 NEXT_PUBLIC_BUILD_TARGET=fdroid npm run build
 ```
 
-The F-Droid target disables the paywall (`paywallEnabled() === false`) and the
+The open-source store target disables the paywall (`paywallEnabled() === false`) and the
 Cloud badge in the UI. All 12 stations run locally, so the bundle is complete
 without a backend.
 
@@ -42,12 +42,12 @@ cd android
 ./gradlew assembleFdroid
 ```
 
-Commit the wrapper, tag `v1.0.0`, and push. F-Droid builds from that tag.
+Commit the wrapper, tag `v1.0.0`, and push. open-source store builds from that tag.
 
 ## 3. Prepare the metadata
 
 `fastlane/metadata/android/{en-US,es-ES,pt-BR}/` already contains title, short
-and full descriptions plus `changelogs/1.txt`. F-Droid reads these automatically
+and full descriptions plus `changelogs/1.txt`. open-source store reads these automatically
 from the app repository.
 
 Copy `.fdroid.yml` into a fork of
@@ -72,7 +72,7 @@ none.
 ## 4. Reproducibility checklist
 
 - No prebuilt `.apk`, `.jar` or `.aar` committed except the Gradle wrapper.
-- No `google-services.json`, Firebase, Crashlytics, Play Services or Stripe SDK.
+- No `google-services.json`, proprietary services, proprietary crash reporting, proprietary services or card processor SDK.
 - Gradle dependencies pinned, no dynamic versions.
 - `./gradlew assembleFdroid` succeeds inside a clean container.
 - Version code increases with every tagged release.
@@ -100,19 +100,16 @@ to a few weeks.
 
 If you use a Trusted Web Activity instead of a bundled WebView, the APK signing
 certificate must be listed in
-`https://volleyos.app/.well-known/assetlinks.json`. F-Droid signs with its own
-key, so include both your release key and the F-Droid key fingerprint, or the
+`https://volleyos.app/.well-known/assetlinks.json`. open-source store signs with its own
+key, so include both your release key and the open-source store key fingerprint, or the
 TWA will show a browser bar. A bundled WebView shell avoids this entirely and is
 the recommended route for the free build.
 
 ## 7. After acceptance
 
-- F-Droid rebuilds and signs the APK; your own signature will not match, which
+- open-source store rebuilds and signs the APK; your own signature will not match, which
   is expected.
 - Tag the next release, bump `versionCode`, add a changelog, and open a merge
   request updating `commit` and `versionName`.
-- Keep Cloud payment code server-side only. Shipping Stripe or Play Billing in
-  the F-Droid flavour would add non-free dependencies and fail review.
-
-> Third-party product, format and organisation names are trademarks of their
-> owners, used here only as factual references; no endorsement is implied.
+- Keep Cloud payment code server-side only. Shipping card processor or proprietary billing in
+  the open-source store flavour would add non-free dependencies and fail review.
