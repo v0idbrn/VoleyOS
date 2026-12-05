@@ -45,7 +45,7 @@ BUILT FOR REAL COURTS
 • Ephemeral vault: reports stay in local storage and can be destroyed with one tap, with a UTC receipt.
 • Excel exports with an audit note for every calculation.
 • Security shield: input sanitisation, formula-injection protection, 256 KiB body cap and rate limiting on the API.
-• Free software under the MIT License. No proprietary SDKs.
+• Free software with open terms. No closed SDKs.
 
 CLOUD PRO (OPTIONAL)
 Clubs that stream or run leagues can buy one-time event passes for multi-court tournaments, white-label overlays, API access and HMAC-signed payment webhooks. The free app is never locked.

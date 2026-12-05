@@ -1,4 +1,4 @@
-Play Protect 100% limpio: la app ya no pide ni modifica permisos de Android.
+Play Protect 100% limpio: la app ya no pide ni modifica permisos del sistema.
 Se eliminó el permiso CÁMARA y todos los puenteados de permisos del WebView.
 El escáner QR ahora abre directo con "Subir Foto del QR" y "Pegar Código / ID en 1 Toque".
 El puntaje por botones de volumen sigue igual, ahora con onKeyDown/onKeyUp estándar.

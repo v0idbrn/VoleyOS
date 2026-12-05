@@ -1,4 +1,4 @@
 v1.0.0
 - First open-source store release: 12 offline volleyball modules.
 - Trilingual UI (ES/EN/PT), ephemeral vault and stream overlay overlay.
-- No telemetry, no accounts, no proprietary SDKs.
+- No telemetry, no accounts, no closed SDKs.

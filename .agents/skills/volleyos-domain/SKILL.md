@@ -13,4 +13,4 @@ Use when touching volleyball rules, engine maths or module UX.
 ## Workflow
 1. Engine first in `backend/app/services/`, tests next to it in `backend/tests/`.
 2. Mirror the calculator in `frontend/src/lib/local-engines.ts`.
-3. Run the gate commands in `AGENTS.md` before committing.
+3. Run the backend and frontend gate commands before committing.

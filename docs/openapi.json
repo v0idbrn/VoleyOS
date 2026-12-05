@@ -2,16 +2,8 @@
   "openapi": "3.1.0",
   "info": {
     "title": "VolleyOS Global API",
-    "description": "36 volleyball engines: biomechanics, rotations, scouting, scoreboards, tournaments, pickup, OBS overlay, pocket VAR, beach, volleycards, tempo, ACWR, block shadow, seams, setter IQ, lineup slips, integrity seals, offline capsules, referee cards, substitutions, court split, fan signals, setter playbooks, MVP awards, timeout chalkboards, momentum coaching, snake captain drafts, roster passes, equipment inspection, SVG posters, serve radar, matchup matrices, block-out labs, practice planning, play-by-play narration and player career passports. Decimal-only maths, no telemetry.",
-    "contact": {
-      "name": "VolleyOS Global",
-      "url": "https://github.com/v0idbrn/VoleyOS"
-    },
-    "license": {
-      "name": "MIT",
-      "url": "https://opensource.org/license/mit"
-    },
-    "version": "5.0.0"
+    "description": "60 volleyball engines: biomechanics, rotations, scouting, scoreboards, tournaments, pickup, stream overlay, pocket VAR, beach, volleycards, tempo, ACWR, block shadow, seams, setter IQ, lineup slips, integrity seals, offline capsules, referee cards, substitutions, court split, fan signals, setter playbooks, MVP awards, timeout chalkboards, momentum coaching, snake captain drafts, roster passes, equipment inspection, SVG posters, serve radar, matchup matrices, block-out labs, practice planning, play-by-play narration, player career passports, aerodynamics, rally clipping, recruiting dossiers, system transitions, deception reading, inclusive adaptive volleyball, ELO ranking, team treasury, house rules, arena DJ cues, court slang, air-gapped QR sync, gym screens, scoresheets, offline video telestration, playbook animation, shot heatmaps, tournament nutrition, injury prehab, tiebreak command, bracket design, sponsor decks, head-to-head history and peripheral reflex tests. Decimal-only maths, no telemetry.",
+    "version": "8.0.0"
   },
   "paths": {
     "/api/v1/catalog/modules": {
@@ -252,6 +244,46 @@
         }
       }
     },
+    "/api/v1/security/creator-unlock": {
+      "post": {
+        "summary": "Creator Unlock",
+        "operationId": "creator_unlock_api_v1_security_creator_unlock_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreatorUnlockRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "type": "object",
+                  "title": "Response Creator Unlock Api V1 Security Creator Unlock Post"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/live": {
       "post": {
         "summary": "Create Live",
@@ -468,6 +500,22 @@
               "type": "string",
               "title": "Job Id"
             }
+          },
+          {
+            "name": "X-Creator-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Creator-Key"
+            }
           }
         ],
         "responses": {
@@ -518,6 +566,22 @@
               "type": "string",
               "default": "xlsx",
               "title": "Format"
+            }
+          },
+          {
+            "name": "X-Creator-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Creator-Key"
             }
           }
         ],
@@ -675,6 +739,34 @@
   },
   "components": {
     "schemas": {
+      "CreatorUnlockRequest": {
+        "properties": {
+          "creator_key": {
+            "type": "string",
+            "maxLength": 256,
+            "minLength": 1,
+            "title": "Creator Key"
+          },
+          "job_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 64
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Job Id"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "creator_key"
+        ],
+        "title": "CreatorUnlockRequest"
+      },
       "HTTPValidationError": {
         "properties": {
           "detail": {

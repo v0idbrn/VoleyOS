@@ -13,7 +13,7 @@ payment webhooks. We take reports seriously.
 ## Reporting a vulnerability
 
 - Use a private GitHub Security Advisory:
-  <https://github.com/v0idbrn/VoleyOS/security/advisories/new>
+  the private advisory form in the repository
 - Do not open a public issue for an unpatched vulnerability.
 - Include the affected endpoint or module, reproduction steps, impact and the
   version/commit you tested.
@@ -53,8 +53,8 @@ Out of scope:
   be audited without the secret.
 - Responses set CSP, `X-Content-Type-Options: nosniff`,
   `X-Frame-Options: SAMEORIGIN`, `Referrer-Policy: no-referrer` and a strict
-  Permissions-Policy.
-- No analytics, telemetry, advertising or proprietary SDKs.
+  policy header.
+- No analytics, telemetry, advertising or closed SDKs.
 
 ## Secrets and deployment
 

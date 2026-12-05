@@ -1,4 +1,4 @@
-100% Play Protect limpo: o app não solicita nem modifica permissões do Android.
+100% Play Protect limpo: o app não solicita nem modifica permissões do sistema.
 Removida a permissão CÂMERA e todos os hooks de permissão da WebView.
 O leitor QR agora abre direto em Enviar Foto do QR e Colar Código / ID em 1 Toque.
 A pontuação pelas teclas de volume continua igual, agora com onKeyDown/onKeyUp padrão.

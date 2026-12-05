@@ -42,7 +42,7 @@ HECHO PARA CANCHAS REALES
 • Bóveda efímera: los reportes quedan en tu almacenamiento local y se destruyen con un toque, con recibo UTC.
 • Exportes Excel con nota de auditoría en cada cálculo.
 • Escudo de seguridad: saneamiento de entradas, protección contra inyección de fórmulas, tope de 256 KiB y límite de peticiones en la API.
-• Software libre bajo licencia MIT. Sin SDKs propietarios.
+• Software libre bajo clave MIT. Sin SDKs propietarios.
 
 CLOUD PRO (OPCIONAL)
 Clubes que transmiten u organizan ligas pueden comprar pases por evento para torneos multi-cancha, overlays con marca propia, API y webhooks de pago firmados con HMAC. La app gratuita nunca se bloquea.

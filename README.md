@@ -2,36 +2,28 @@
 
 [English](README.md) · [Español](README.es.md) · [Português](README.pt.md)
 
-[![Version](https://img.shields.io/badge/version-v11.3.4-FF3B5C?style=for-the-badge)](https://github.com/v0idbrn/VoleyOS/releases/latest)
-
 ![VoleyOS Live Demo](docs/voleyos-demo.gif)
-[![Modules](https://img.shields.io/badge/modules-61-FF3B5C?style=for-the-badge&color=EAB308)](#encyclopedia-of-the-61-modules)
-[![Offline](https://img.shields.io/badge/100%25-offline--first-FF3B5C?style=for-the-badge&color=EAB308)](#why-volleyos-exists)
-[![Android](https://img.shields.io/badge/Android%20APK-voleyos--universal-FF3B5C?style=for-the-badge&color=EAB308)](https://github.com/v0idbrn/VoleyOS/releases/latest/download/voleyos-universal.apk)
-[![Licence](https://img.shields.io/badge/licence-MIT-FF3B5C?style=for-the-badge&color=EAB308)](LICENSE)
 
-## 📱 Download Android APK
+## 📱 Download APK
 
-[![Download APK](https://img.shields.io/badge/APK-voleyos--universal.apk-FF3B5C?style=for-the-badge&logo=android)](https://github.com/v0idbrn/VoleyOS/releases/latest/download/voleyos-universal.apk)
-
-Signed universal APK built by GitHub Actions on every `v*` tag. Android 7.0+ (minSdk 24), trilingual, offline-first, no accounts and no telemetry. Open-source store ready.
+Signed universal APK built by GitHub Actions on every `v*` tag. Mobile OS 7.0+ (minSdk 24), trilingual, offline-first, no accounts and no telemetry. Open-source store ready.
 
 ## 🆕 What's new in v11.0.0 — Ultimate Overhaul
 
 - **🚀 Group chat → Court in 20s**: paste the group list in 🍻 Picadito, tap `⚖️ Balancear` and the local MMR record splits two even teams with a bench rotation order; `🚀 Enviar Equipos` boots ⏱️ Cancha already loaded.
-- **🏐 Vertical Cancha dock**: 4-button primary dock (Undo · Audio · Table Mode · More), 🎯 Focus Mode, pure `#000000` OLED theme and 4-level scouting depth (N0 points → N3 pro `.DVW` console).
-- **⚡ Tap-to-DVW scouting**: the post-point quick tagger generates real scouting codes (`*14AH#`, `*05A#`, `=`…), a 4-direction swipe pad drills shorthand, and 🎙️ voice dictation scores by saying "punto local".
+- **🏐 Vertical Cancha dock**: 4-button primary dock (Undo · Audio · Table Mode · More), 🎯 Focus Mode, pure `#000000` OLED theme and 4-level scouting depth (N0 points → N3 pro scout console).
+- **⚡ Tap-to-scout**: the post-point quick tagger generates real scouting codes (`*14AH#`, `*05A#`, `=`…), a 4-direction swipe pad drills shorthand, and 🎙️ voice dictation scores by saying "punto local".
 - **🦺 Smart Auto-Líbero**: the libero swaps in for back-row middle blockers and out at P4 with zero counted substitutions; a 5-1 overlap validator, triangular/quadrangular standings and key-free roster swap codes complete the kit.
 - **🏁 End-of-match hub**: Chat summary, MVP/Mufa votes move the local MMR (±5), La Vaquita 2.0 debtors ledger with debt reminders and a crimson-on-black PNG story card for Stories/chat.
 - **📊 Live inline metrics**: K1% · K2% · Side-Out% · attack efficiency under the scoreboard, ⚖️ El Juez quick-rule drawer, 15s timeout diagnostic card and "Las 3 Claves del Partido" — zero NaN.
 - **🧭 Navigation surgery**: 3-path quick launch, an 8-workstation task switcher over the 61 modules and 🧪 beta credibility badges on experimental hardware meters.
-- **🔒 Zero-telemetry purge**: no PostHog, no session replay, no third-party analytics — 100% offline and local only.
-- **Keeps everything from v10.3.0**: Table Mode, courtside `.dvw` console and the rally mistake linter.
+- **🔒 Zero-telemetry purge**: no PostHog, no session replay, no external analytics — 100% offline and local only.
+- **Keeps everything from v10.3.0**: Table Mode, courtside scout console and the rally mistake linter.
 
 ## 🆕 What's new in v10.3.0 — Table Mode & Courtside
 
-- **📱 Landscape Table Mode**: turn the phone sideways in ⏱️ Cancha (or tap `📱 Modo Mesa`) and the whole screen becomes a 50/50 split scoreboard — giant tabular scores you tap to score, team name + SACA badge on top, a `−1` in each outer corner and a 5-button floating dock (Undo, Swap side, Whistle, Reset 0-0, Exit). Android rotation is seamless (`configChanges`, no Activity restart) and the screen never dims mid-rally.
-- **⌨️ Courtside scouting console (Modo Pro)**: type shorthand like `*14AT#42B2` and read it back in plain language *before* pressing Enter, log it with one key, then import / export real `.dvw` files — plus a 1-click demo sheet so testers need no file.
+- **📱 Landscape Table Mode**: turn the phone sideways in ⏱️ Cancha (or tap `📱 Modo Mesa`) and the whole screen becomes a 50/50 split scoreboard — giant tabular scores you tap to score, team name + SACA badge on top, a `−1` in each outer corner and a 5-button floating dock (Undo, Swap side, Whistle, Reset 0-0, Exit). Mobile rotation is seamless (`configChanges`, no Activity restart) and the screen never dims mid-rally.
+- **⌨️ Courtside scouting console (Modo Pro)**: type shorthand like `*14AT#42B2` and read it back in plain language *before* pressing Enter, log it with one key, then import / export real scout files — plus a 1-click demo sheet so testers need no file.
 - **⚠️ Rally mistake linter**: flags double receptions, attacks marked blocked with no opponent block, back-row players hitting from the front zone and rotation slips, live as you scout.
 - **🎬 Clip playlists in the telestrator**: timestamped clips filterable by player (`#`), skill (`S/R/E/A/B/D`) and rotation (`P1..P6`), each code editable inline.
 - **💾 Reddit-proof UX**: the whole match auto-persists across reloads, PC shortcuts `A/L/Z/S/C/M` work, `📋 Copiar Resumen` copies a boxscore, and no division can ever render `NaN%`.
@@ -40,28 +32,28 @@ Signed universal APK built by GitHub Actions on every `v*` tag. Android 7.0+ (mi
 ## 🆕 What's new in v10.2.3 — Crest Edition
 
 - **🏆 Full VoleyOS crest icon**: the placeholder circle is gone — obsidian diamond, crimson medallion, seamed volleyball, white-and-red V-spike and the VOLEY/OS wordmark on the adaptive icon, all 10 density PNGs and the web icons.
-- **🛡️ 100% Play Protect clean**: the CAMERA permission and every WebView permission-granting hook are gone; the QR scanner opens straight into *Upload QR Photo* / *Paste Code in 1 Tap*, and volume-key scoring runs on standard `onKeyDown`/`onKeyUp` (v10.2.1).
-- **📱 A really simple 'Modo Simple'**: phones and browsers now start with a 3-tab experience (Cancha, Picadito & Amigos, Ajustes) and hide the 61-module grid, Pizarra, Lab & IA, role banners and the technical search bar; 'Modo Pro' restores the full app. It also fixes the missing launcher icon on Android 8–14 (v10.1.3).
+- **🛡️ 100% Play Protect clean**: the CAMERA access and every WebView access-granting hook are gone; the QR scanner opens straight into *Upload QR Photo* / *Paste Code in 1 Tap*, and volume-key scoring runs on standard `onKeyDown`/`onKeyUp` (v10.2.1).
+- **📱 A really simple 'Modo Simple'**: phones and browsers now start with a 3-tab experience (Cancha, Picadito & Amigos, Ajustes) and hide the 61-module grid, Pizarra, Lab & IA, role banners and the technical search bar; 'Modo Pro' restores the full app. It also fixes the missing launcher icon on older versions (v10.1.3).
 - **🖍️ Renovated Cancha scoreboard**: New Match and Reset Set one tap away at the top, a points/sets editor synced with the set counter and set history, match-winner and set-won banners with Rematch / New Match / Undo, plus the SACA badge, −1 buttons and quick chips (v10.2.0).
 - **👥 Multi-admin co-scoring**: several phones score the same match at once, or open the room to *Everyone Scores* (Open Table) so any connected phone can score, switch serve or undo — over cloud rooms or the `:8765` hotspot, with conflict-free revision-number sync (v10.2.2).
 - **Keeps everything from v10.1.2/v10.1.0/v10.0.x**: native QR scanner, screen-to-screen PRO unlock, unified court audio, Simple/Pro board, Olympus Titan vault, live micro-scout and the TV overlay.
 
 ## 🆕 What's new in v10.1.2 — Court-Ready Edition
 
-- **📷 Built-in camera QR scanner**: a native scanner (camera / photo upload / clipboard paste / manual) that reads device IDs, live-room codes, hotspot URLs and licences full-screen on the phone — no app store, no extra install.
-- **🔑 Screen-to-screen PRO unlock**: display your licence or device QR and let a friend scan it to activate PRO on their phone instantly — offline, no server round-trip.
+- **📷 Built-in camera QR scanner**: a native scanner (camera / photo upload / clipboard paste / manual) that reads device IDs, live-room codes, hotspot URLs and keys full-screen on the phone — no app store, no extra install.
+- **🔑 Screen-to-screen PRO unlock**: display your key or device QR and let a friend scan it to activate PRO on their phone instantly — offline, no server round-trip.
 - **🔈 Unified court audio**: every whistle and arena cue (monster block, super spike, ace siren, challenge suspense, set-point heartbeat) routes through the high-gain PCM + native AudioTrack engine, so automatic match events now sound as loud as the manual sound bar.
-- **📋 Native clipboard & download bridge**: every copy and exporter (.png/.csv/.svg/.vos/.xlsx) reaches the Android clipboard and public Downloads under the APK's `file://` origin, with a truthful toast — no silent failures.
-- **💬 Visible JS dialogs + camera permissions**: `alert`/`confirm`/`prompt` render natively and the WebView grants the camera/mic the scanner needs.
+- **📋 Native clipboard & download bridge**: every copy and exporter (.png/.csv/.svg/.vos/.xlsx) reaches the system clipboard and public Downloads under the APK's `file://` origin, with a truthful toast — no silent failures.
+- **💬 Visible JS dialogs + camera access**: `alert`/`confirm`/`prompt` render natively and the WebView grants the camera/mic the scanner needs.
 - **Keeps everything from v10.1.0/v10.0.x**: Simple/Pro board, Olympus Titan vault, live micro-scout, TV overlay and the obsidian/crimson adaptive icon.
 
 ## 🆕 What's new in v10.0.0 — Olympus Titan Edition
 
-- **🛡️ Crash-proof, tamper-evident vault**: a 500 MB IndexedDB engine past Android WebView's 5 MB ceiling, Merkle-chained Mi Temporada matches, AES-256-GCM password-protected `.vos` exports and a monotonic clock guard that rejects licence time-travel.
+- **🛡️ Crash-proof, tamper-evident vault**: a 500 MB IndexedDB engine past system WebView's 5 MB ceiling, Merkle-chained Mi Temporada matches, AES-256-GCM password-protected `.vos` exports and a monotonic clock guard that rejects key time-travel.
 - **🥊 Live micro-scout**: tag every point in one tap (attack/block/ace/tip/opponent error) from ⏱️ Cancha and get a scouting-style R1–R6 box score — K1 side-out %, K2 break-point %, attack efficiency, aces/blocks — plus a 🧠 bleeding-rotation alert naming the cover zone or the timeout to call.
 - **🗺️ Zero double typing**: tagged attack coordinates flow straight into the Shot Heatmap for a full end-of-match report.
 - **📺 TV broadcast overlay** at `/tv`: set-by-set chips, live room/mesh ticker, and browser-source params `?chroma=1` (EBU green `#00B140` key) and `?clean=1` (no chrome).
-- **🔑 PIN bench mesh**: the zero-data court hotspot locks `/state` behind a fresh 4-digit PIN; bench phones scan one QR into the giant PIN-locked scoreboard at `http://<ip>:8765/?pin=NNNN` — 0 MB of internet.
+- **🔑 PIN bench mesh**: the zero-data court hotspot locks `/state` behind a fresh 4-digit PIN; bench phones scan one QR into the giant PIN-locked scoreboard at `<ip>:8765/?pin=NNNN` — 0 MB of internet.
 - **🔫 Live ball radar**: arm at release, stop at the gate, read km/h with best/average stats and PRO/ELITE/CLUB/BASE tiers over 3 m, 9 m and 18 m gates.
 - **⚡ Reaction-time drill**: false-start-safe stimulus pad (0.8–2.2 s hide delay, 80–1200 ms window) scoring mean/best/rating in the Reflex Trainer.
 - **⫲ Split-screen Telestrator 2.0**: load videos A and B side by side with independent drawings and one-tap sync.
@@ -89,7 +81,7 @@ Everything runs inside the browser or WebView with zero network requests, trilin
 
 ## How VolleyOS is used: the 5-tab native shell
 
-The app is a fixed 100dvh Android-feel shell. On first open, a 3-tap onboarding (language → role → four favourites) opens the tab you will use most and pins the four modules that matter for your role.
+The app is a fixed 100dvh mobile-feel shell. On first open, a 3-tap onboarding (language → role → four favourites) opens the tab you will use most and pins the four modules that matter for your role.
 
 ### 🏠 Inicio / Home
 
@@ -126,7 +118,7 @@ The app is a fixed 100dvh Android-feel shell. On first open, a 3-tap onboarding 
 - Export real OpenXML .xlsx workbooks and A4 printable scoresheets in Airplane Mode — no spreadsheet app, no server, no account.
 - Clone a live scoreboard to another phone via multi-frame QR (HMAC-signed tokens) with both devices offline.
 - Store reports in the ephemeral vault and destroy them with one tap (real delete, no trash can).
-- Native copy/paste works in every text input — paste a roster or a licence key comfortably.
+- Native copy/paste works in every text input — paste a roster or an activation key comfortably.
 
 ### 🍻 Picadito & Amigos / Casual suite
 
@@ -241,9 +233,9 @@ Six role profiles, ten or eleven modules each. Every entry says what the module 
 
 ## Architecture & security shield
 
-- **Backend:** Python 3.13+ / FastAPI / Pydantic v2, Decimal-only physics and money (zero binary floats), SQLite (WAL) for live rooms and jobs.
-- **Frontend:** Next.js App Router + TypeScript strict (zero any), Tailwind, Zod, Vitest; 61 TS mirrors of the 61 Python engines.
-- **Android:** Gradle, AGP 8.5.2, JDK 17; hardened WebView; JS bridge for volume scoring, back navigation and the gym screen; screenOrientation="user" everywhere, so the phone's own rotation lock is always respected.
+- **Backend:** Python 3.13+ / API service / Pydantic v2, Decimal-only physics and money (zero binary floats), SQLite (WAL) for live rooms and jobs.
+- **Frontend:** App Router + TypeScript strict (zero any), Tailwind, Zod, Vitest; 61 TS mirrors of the 61 Python engines.
+- **mobile shell:** Gradle, AGP 8.5.2, JDK 17; hardened WebView; JS bridge for volume scoring, back navigation and the gym screen; screenOrientation="user" everywhere, so the phone's own rotation lock is always respected.
 - **Security:** CSP and strict privacy headers (no-store, nosniff, no-referrer, DENY framing), 256 KiB body cap, 120 req/min/IP, XSS and formula-injection sanitisation, HMAC-SHA256 integrity seals.
 - **Dual build:** NEXT_PUBLIC_BUILD_TARGET=cloud|fdroid compiles the same code for the commercial Cloud Pro and the free open-source build.
 - **Creator key:** only the SHA-256 digest ships in the public build; the raw master key never leaves GitHub Secrets or your machine.
@@ -265,7 +257,7 @@ run_local.bat
 ./run_local.sh
 ```
 
-Backend at http://localhost:8000 (API docs at /docs), app at http://localhost:3000. With Docker:
+Backend at localhost:8000 (API docs at /docs), app at localhost:3000. With Docker:
 
 ```bash
 docker compose up --build
@@ -278,7 +270,7 @@ cd frontend && VOLEYOS_STATIC_EXPORT=true npm run build
 # host ./out with any static file server; everything works offline.
 ```
 
-Android APK locally:
+APK locally:
 
 ```bash
 build_apk.sh        # or build_apk.bat on Windows
@@ -294,7 +286,7 @@ build_apk.sh        # or build_apk.bat on Windows
 - `POST /api/v1/jobs` -> `GET /jobs/{id}/preview` -> signed payment webhook -> `GET /jobs/{id}/download?format=xlsx|csv` (402 until paid).
 - `DELETE /api/v1/jobs/{id}` - destroy data and return a signed UTC receipt.
 
-Every API response carries no-store, nosniff, SAMEORIGIN, no-referrer and a strict Permissions-Policy. Mutating requests are capped at 256 KiB and 120 per minute per IP.
+Every API response carries no-store, nosniff, SAMEORIGIN, no-referrer and a strict policy header. Mutating requests are capped at 256 KiB and 120 per minute per IP.
 
 ## Development gates
 
@@ -311,11 +303,9 @@ cd frontend && npm run typecheck && npm run test && npm run build
 - `docs/HANDOFF.md` - sprint log and current state.
 - `docs/QA_REPORT.md` - gates, E2E evidence and known limits.
 - `docs/LAUNCH_PLAYBOOK.md` - deploy, domain, payments, rollback.
-- `docs/FDROID_SUBMISSION_GUIDE.md` - offline Android distribution.
+- `docs/FDROID_SUBMISSION_GUIDE.md` - offline mobile distribution.
 - `docs/openapi.json` - generated API contract.
 - `SECURITY.md` - vulnerability disclosure and threat model.
 - `CONTRIBUTING.md` - local setup, style and pull-request gates.
 
-## License
-
-MIT (see LICENSE). Store friendly: no tracking, no proprietary SDKs, no telemetry. Commercial White-Label runs under a separate agreement - the open core stays open.
+Released under the MIT License.

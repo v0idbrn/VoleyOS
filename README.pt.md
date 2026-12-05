@@ -2,36 +2,28 @@
 
 [English](README.md) · [Español](README.es.md) · **Português**
 
-[![Version](https://img.shields.io/badge/version-v11.3.4-FF3B5C?style=for-the-badge)](https://github.com/v0idbrn/VoleyOS/releases/latest)
-
 ![VoleyOS Live Demo](docs/voleyos-demo.gif)
-[![Módulos](https://img.shields.io/badge/módulos-61-FF3B5C?style=for-the-badge&color=EAB308)](#enciclopédia-dos-61-módulos)
-[![Offline](https://img.shields.io/badge/100%25-offline--primeiro-FF3B5C?style=for-the-badge&color=EAB308)](#por-que-o-volleyos-existe)
-[![Android](https://img.shields.io/badge/APK%20Android-voleyos--universal-FF3B5C?style=for-the-badge&color=EAB308)](https://github.com/v0idbrn/VoleyOS/releases/latest/download/voleyos-universal.apk)
-[![Licença](https://img.shields.io/badge/licença-MIT-FF3B5C?style=for-the-badge&color=EAB308)](LICENSE)
 
-## 📱 Baixar APK para Android
+## 📱 Baixar APK
 
-[![Download APK](https://img.shields.io/badge/APK-voleyos--universal.apk-FF3B5C?style=for-the-badge&logo=android)](https://github.com/v0idbrn/VoleyOS/releases/latest/download/voleyos-universal.apk)
-
-APK universal assinado, construído pelo GitHub Actions a cada tag `v*`. Android 7.0+ (minSdk 24), trilíngue, offline primeiro, sem contas e sem telemetria. Pronto para lojas livres.
+APK universal assinado, construído pelo GitHub Actions a cada tag `v*`. Mobile OS 7.0+ (minSdk 24), trilíngue, offline primeiro, sem contas e sem telemetria. Pronto para lojas livres.
 
 ## 🆕 Novidades da v11.0.0 — Ultimate Overhaul
 
 - **🚀 Chat do grupo → Quadra em 20s**: cole a lista no 🍻 Picadito, toque em `⚖️ Balancear` e o MMR local forma duas equipes parelhas com ordem de banco; `🚀 Enviar Equipes` abre a ⏱️ Quadra carregada.
-- **🏐 Dock vertical**: dock primário de 4 botões (Desfazer · Áudio · Modo Mesa · Mais), 🎯 Modo Foco, tema OLED puro `#000000` e scout de 4 níveis (N0 pontos → N3 consola `.DVW` pro).
-- **⚡ Tag rápido → .DVW** com swipe pad de 4 direções e 🎙️ ditado por voz gerando códigos de scouting reais (`*14AH#`, `*05A#`, `=`…).
+- **🏐 Dock vertical**: dock primário de 4 botões (Desfazer · Áudio · Modo Mesa · Mais), 🎯 Modo Foco, tema OLED puro `#000000` e scout de 4 níveis (N0 pontos → N3 consola de scouting pro).
+- **⚡ Tag rápido → código scout** com swipe pad de 4 direções e 🎙️ ditado por voz gerando códigos de scouting reais (`*14AH#`, `*05A#`, `=`…).
 - **🦺 Auto-Líbero inteligente** troca o líbero pelos centrais na zona de trás sem gastar substituições; validador de sobreposição 5-1 e classificação de triangulares.
 - **🏁 Hub de encerramento**: resumo de chat, votos MVP/Mufa no MMR (±5), La Vaquita 2.0 com cobranças e cartão PNG carmim sobre preto.
 - **📊 K1% · K2% · Side-Out% ao vivo**, ⚖️ O Juiz, cartão de diagnóstico, 3 chaves da partida, zero NaN.
 - **🧭 3 caminhos de lançamento rápido e 8 estações de navegação sobre os 61 módulos, 🧪 selos beta.**
 - **🔒 Zero telemetria: sem PostHog, sem session replay, 100% offline.**
-- **Mantém tudo do v10.3.0**: Modo Mesa, consola `.dvw` e linter de erros de rally.
+- **Mantém tudo do v10.3.0**: Modo Mesa, consola de scouting e linter de erros de rally.
 
 ## 🆕 Novidades da v10.3.0 - Modo Mesa e Courtside
 
-- **📱 Modo Mesa apaisado**: vire o celular na ⏱️ Cancha (ou toque em `📱 Modo Mesa`) e a tela inteira vira um placar dividido 50/50 — placares gigantes com números tabulares que somam em um toque, nome do time + distintivo `🏐 SACA`, um `−1` em cada canto externo e um dock flutuante de 5 botões (Desfazer, Trocar de lado, Apito, Zerar 0-0, Sair). A rotação do Android é contínua (`configChanges`, sem reiniciar a Activity) e a tela nunca apaga no meio do rally.
-- **⌨️ Console Courtside de scouting (Modo Pro)**: digite siglas como `*14AT#42B2` e leia em linguagem simples *antes* de apertar Enter, registre com uma tecla e importe / exporte arquivos `.dvw` reais — além de uma demo em 1 toque para testar sem arquivo.
+- **📱 Modo Mesa apaisado**: vire o celular na ⏱️ Cancha (ou toque em `📱 Modo Mesa`) e a tela inteira vira um placar dividido 50/50 — placares gigantes com números tabulares que somam em um toque, nome do time + distintivo `🏐 SACA`, um `−1` em cada canto externo e um dock flutuante de 5 botões (Desfazer, Trocar de lado, Apito, Zerar 0-0, Sair). A rotação do sistema é contínua (`configChanges`, sem reiniciar a Activity) e a tela nunca apaga no meio do rally.
+- **⌨️ Console Courtside de scouting (Modo Pro)**: digite siglas como `*14AT#42B2` e leia em linguagem simples *antes* de apertar Enter, registre com uma tecla e importe / exporte arquivos de scouting reais — além de uma demo em 1 toque para testar sem arquivo.
 - **⚠️ Linter de erros de rally**: marca duplas recepções, ataques bloqueados sem bloqueio adversário, atacantes da linha de trás na zona frontal e rotações desalinhadas, ao vivo.
 - **🎬 Playlists de clips no telestrator**: clips com marcação de tempo filtráveis por jogador (`#`), habilidade (`S/R/E/A/B/D`) e rotação (`P1..P6`), com edição inline de cada código.
 - **💾 UX à prova de Reddit**: a partida persiste sozinha ao recarregar, atalhos de PC `A/L/Z/S/C/M`, `📋 Copiar Resumen` para copiar o placar e nenhuma divisão pode renderizar `NaN%`.
@@ -41,27 +33,27 @@ APK universal assinado, construído pelo GitHub Actions a cada tag `v*`. Android
 
 - **🏆 Escudo completo do VoleyOS**: acabou o círculo de preenchimento — losango obsidiana, medalhão carmesim, bola de vôlei com costuras, pico V branco e vermelho e a pílula VOLEY/OS no ícone adaptativo, nos 10 PNGs de densidade e nos ícones web.
 - **🛡️ Play Protect 100% limpo**: sumiu a permissão CÂMERA e todos os hooks de permissão da WebView; o leitor QR abre direto em *Enviar Foto do QR* e *Colar Código / ID em 1 Toque*, e a pontuação pelas teclas de volume usa `onKeyDown`/`onKeyUp` padrão (v10.2.1).
-- **📱 Um "Modo Simple" de verdade**: em celulares e navegadores começa com 3 abas (Cancha, Picadito & Amigos, Ajustes) e oculta a grade de 61 módulos, o Quadro, o Lab & IA, as faixas de perfil e a barra de busca técnica; o *Modo Pro* devolve o app completo. Também corrige o ícone que faltava no launcher do Android 8–14 (v10.1.3).
+- **📱 Um "Modo Simple" de verdade**: em celulares e navegadores começa com 3 abas (Cancha, Picadito & Amigos, Ajustes) e oculta a grade de 61 módulos, o Quadro, o Lab & IA, as faixas de perfil e a barra de busca técnica; o *Modo Pro* devolve o app completo. Também corrige o ícone que faltava no launcher do older versions (v10.1.3).
 - **🖍️ Placar da Cancha renovado**: Novo Jogo e Reiniciar Set com um toque sempre no topo, editor de pontos/sets sincronizado com o contador e o histórico, banners de vencedor e de set vencido com Revanche / Nova Partida / Desfazer, além do distintivo SACA, botões −1 e chips rápidos (v10.2.0).
 - **👥 Co-arbitragem multi-admin**: vários celulares anotam o mesmo jogo ao mesmo tempo, ou você abre a sala para *Todos Anotam* (Mesa Aberta) e qualquer celular conectado anota, troca o saque ou desfaz — em salas na nuvem ou no hotspot `:8765`, com sincronização sem conflitos por número de revisão (v10.2.2).
 - **Mantém tudo do v10.1.2/v10.1.0/v10.0.x**: leitor QR nativo, desbloqueio PRO tela a tela, áudio unificado da quadra, placar Simples/Pro, cofre Olympus Titan, micro-scout ao vivo e overlay de TV.
 
 ## 🆕 Novidades da v10.1.2 — Edição pronta para a quadra
 
-- **📷 Leitor QR de câmera integrado**: scanner nativo (câmera / enviar foto / colar da área de transferência / manual) que lê IDs de dispositivo, códigos de sala, URLs de hotspot e licenças em tela cheia no celular — sem lojas nem instalações extras.
-- **🔑 Desbloqueio PRO tela a tela**: mostre sua licença ou QR do dispositivo e deixe um amigo escanear para ativar PRO no celular dele na hora — sem servidor.
+- **📷 Leitor QR de câmera integrado**: scanner nativo (câmera / enviar foto / colar da área de transferência / manual) que lê IDs de dispositivo, códigos de sala, URLs de hotspot e chaves em tela cheia no celular — sem lojas nem instalações extras.
+- **🔑 Desbloqueio PRO tela a tela**: mostre sua chave ou QR do dispositivo e deixe um amigo escanear para ativar PRO no celular dele na hora — sem servidor.
 - **🔈 Áudio unificado da quadra**: todos os apitos e cues do ginásio (monster block, super spike, sirene de ace, suspense do desafio, bola de set) passam pelo motor PCM de alto ganho + AudioTrack nativo, então os eventos automáticos soam tão altos quanto a barra manual.
-- **📋 Ponte nativa de área de transferência e downloads**: cada copia e exportador (.png/.csv/.svg/.vos/.xlsx) chega à área de transferência do Android e aos Downloads públicos sob a origem `file://` do APK, com um aviso honesto — sem falhas silenciosas.
+- **📋 Ponte nativa de área de transferência e downloads**: cada copia e exportador (.png/.csv/.svg/.vos/.xlsx) chega à área de transferência do sistema e aos Downloads públicos sob a origem `file://` do APK, com um aviso honesto — sem falhas silenciosas.
 - **💬 Diálogos JS visíveis + permissões de câmera**: `alert`/`confirm`/`prompt` são renderizados nativamente e o WebView concede a câmera/microfone que o scanner precisa.
 - **Mantém tudo do v10.1.0/v10.0.x**: placar Simples/Pro, cofre Olympus Titan, micro-scout ao vivo, overlay de TV e o ícone adaptativo obsidiana/carmesí.
 
 ## 🆕 Novidades da v10.0.0 — Edição Olympus Titan
 
-- **🛡️ Cofre à prova de falhos e manipulação**: motor IndexedDB de 500 MB acima do teto de 5 MB do WebView, partidas da Minha Temporada encadeadas por Merkle, exportações `.vos` com AES-256-GCM e um relógio monotônico que rejeita viagem no tempo de licenças.
+- **🛡️ Cofre à prova de falhos e manipulação**: motor IndexedDB de 500 MB acima do teto de 5 MB do WebView, partidas da Minha Temporada encadeadas por Merkle, exportações `.vos` com AES-256-GCM e um relógio monotônico que rejeita viagem no tempo de chaves.
 - **🥊 Micro-scout ao vivo**: marque cada ponto em um toque (ataque/bloqueio/ace/toque/erro do rival) na ⏱️ Cancha e ganhe um box score R1–R6 estilo scouting — K1 de side-out, K2 de break-point, eficiência de ataque, aces/bloqueios — mais um 🧠 alerta de rotação sangrando com a zona a cobrir ou o tempo a pedir.
 - **🗺️ Zero digitação dupla**: as coordenadas dos seus remates marcados alimentam sozinhas o Mapa de Calor de Remates, para um relatório completo no fim da partida.
 - **📺 Overlay de TV** em `/tv`: chips set a set, placar ao vivo da sala/malha e parâmetros de browser source `?chroma=1` (verde EBU `#00B140`) e `?clean=1` (sem controles).
-- **🔑 Malha de banco com PIN**: o hotspot da quadra sem dados trava `/state` atrás de um PIN de 4 dígitos; os celulares do banco escaneiam um QR para o placar gigante travado em `http://<ip>:8765/?pin=NNNN` — 0 MB de internet.
+- **🔑 Malha de banco com PIN**: o hotspot da quadra sem dados trava `/state` atrás de um PIN de 4 dígitos; os celulares do banco escaneiam um QR para o placar gigante travado em `<ip>:8765/?pin=NNNN` — 0 MB de internet.
 - **🔫 Radar de bola ao vivo**: arme na soltura, pare no portão e leia km/h com melhor/média e níveis PRO/ÉLITE/CLUBE/BASE em portões de 3 m, 9 m e 18 m.
 - **⚡ Teste de tempo de reação**: pad de estímulo à prova de largada errada (atraso 0,8–2,2 s, janela 80–1200 ms) com média/melhor/nota no Treino de Reflexos.
 - **⫲ Telestrator dividido 2.0**: carregue os vídeos A e B lado a lado com traços independentes e sincronização em um toque.
@@ -89,7 +81,7 @@ Tudo roda dentro do navegador ou WebView com **zero chamadas de rede**, trilíng
 
 ## Como o VolleyOS é usado: a aba nativa de 5 seções
 
-O app é um casco fixo `100dvh` com cara de Android. Na primeira abertura, um **onboarding de 3 toques** (idioma → papel → quatro favoritas) abre a aba que você mais vai usar e fixa os quatro módulos que importam no seu papel.
+O app é um casco fixo `100dvh` com cara del sistema. Na primeira abertura, um **onboarding de 3 toques** (idioma → papel → quatro favoritas) abre a aba que você mais vai usar e fixa os quatro módulos que importam no seu papel.
 
 ### 🏠 Início
 
@@ -241,9 +233,9 @@ Seis perfis, dez ou onze módulos cada. Cada entrada: para **que** serve e **com
 
 ## Arquitetura e escudo de segurança
 
-- **Backend:** Python 3.13+ / FastAPI / Pydantic v2, física e dinheiro **só em `Decimal`** (zero floats binários), SQLite (WAL) para salas e jobs.
-- **Frontend:** Next.js App Router + TypeScript estrito (zero `: any`), Tailwind, Zod, Vitest; 61 espelhos TS dos 61 motores Python.
-- **Android:** Gradle, AGP 8.5.2, JDK 17; WebView endurecida; bridge JS para anotar por volume, navegação voltar e tela de ginásio; `screenOrientation="user"` por todo lado, sempre respeitando o bloqueio de rotação do celular.
+- **Backend:** Python 3.13+ / API service / Pydantic v2, física e dinheiro **só em `Decimal`** (zero floats binários), SQLite (WAL) para salas e jobs.
+- **Frontend:** App Router + TypeScript estrito (zero `: any`), Tailwind, Zod, Vitest; 61 espelhos TS dos 61 motores Python.
+- **móvel:** Gradle, AGP 8.5.2, JDK 17; WebView endurecida; bridge JS para anotar por volume, navegação voltar e tela de ginásio; `screenOrientation="user"` por todo lado, sempre respeitando o bloqueio de rotação do celular.
 - **Segurança:** CSP e cabeçalhos rígidos de privacidade (`no-store`, `nosniff`, `no-referrer`, anti-framing DENY), teto de corpo 256 KiB, 120 req/min/IP, saneamento de XSS e injeção de fórmula, selos de integridade HMAC-SHA256.
 - **Build dual:** `NEXT_PUBLIC_BUILD_TARGET=cloud|fdroid` compila o mesmo código pro Cloud Pro comercial e a versão livre.
 - **Chave Creator:** só o digest SHA-256 viaja na build pública; a chave mestra crua nunca sai de GitHub Secrets nem da sua máquina.
@@ -265,7 +257,7 @@ run_local.bat
 ./run_local.sh
 ```
 
-Backend em `http://localhost:8000` (docs da API em `/docs`), app em `http://localhost:3000`. Com Docker:
+Backend em `localhost:8000` (docs da API em `/docs`), app em `localhost:3000`. Com Docker:
 
 ```bash
 docker compose up --build
@@ -278,7 +270,7 @@ cd frontend && VOLEYOS_STATIC_EXPORT=true npm run build
 # sirva ./out com qualquer servidor de arquivos; tudo funciona offline.
 ```
 
-APK Android local:
+APK local:
 
 ```bash
 build_apk.sh        # ou build_apk.bat no Windows
@@ -294,7 +286,7 @@ build_apk.sh        # ou build_apk.bat no Windows
 - `POST /api/v1/jobs` -> `GET /jobs/{id}/preview` -> webhook de pagamento assinado -> `GET /jobs/{id}/download?format=xlsx|csv` (402 até pagar).
 - `DELETE /api/v1/jobs/{id}` - destruir dados e devolver um recibo UTC assinado.
 
-Toda resposta da API carrega `no-store`, `nosniff`, `SAMEORIGIN`, `no-referrer` e um Permissions-Policy rígido. Pedidos mutantes são limitados a 256 KiB e 120 por minuto por IP.
+Toda resposta da API carrega `no-store`, `nosniff`, `SAMEORIGIN`, `no-referrer` e um cabeçalho de política rígido. Pedidos mutantes são limitados a 256 KiB e 120 por minuto por IP.
 
 ## Compuertas de desenvolvimento
 
@@ -311,11 +303,9 @@ cd frontend && npm run typecheck && npm run test && npm run build
 - `docs/HANDOFF.md` - diário de sprints e estado.
 - `docs/QA_REPORT.md` - compuertas, evidência E2E e limites conhecidos.
 - `docs/LAUNCH_PLAYBOOK.md` - deploy, domínio, pagamentos, rollback.
-- `docs/FDROID_SUBMISSION_GUIDE.md` - distribuição Android offline.
+- `docs/FDROID_SUBMISSION_GUIDE.md` - distribuição móvel offline.
 - `docs/openapi.json` - contrato de API gerado.
 - `SECURITY.md` - divulgação de vulnerabilidades e modelo de ameaça.
 - `CONTRIBUTING.md` - instalação local, estilo e compuertas de PR.
 
-## Licença
-
-MIT (ver `LICENSE`). Amigável a lojas livres: sem rastreamento, sem SDKs proprietários, sem telemetria. O White-Label comercial roda sob contrato apartado - o core aberto continua aberto.
+Released under the MIT License.

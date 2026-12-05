@@ -2,7 +2,7 @@
 
 Date: 2026-10-22
 Environment: Windows 11, Python 3.14.3 (backend venv), Node 24.15.0, npm 12.0.2,
-Next.js 15.1.6, Docker 29.5.3 (daemon unavailable).
+web framework 15.1.6, Docker 29.5.3 (daemon unavailable).
 
 ## Gates
 
@@ -22,7 +22,7 @@ Next.js 15.1.6, Docker 29.5.3 (daemon unavailable).
 `scripts/e2e_check.py` against `uvicorn` on :8000 and `next start` on :3000:
 
 - API root and privacy/security headers: no-store, nosniff, SAMEORIGIN,
-  no-referrer, CSP and Permissions-Policy.
+  no-referrer, CSP and policy header.
 - Deep health reports 36/36 engines and version 5.0.0.
 - Catalog reports 36 modules, 6 profiles and 3 pricing tiers.
 - Biomechanics demo returns 5 frame verdicts.
@@ -47,7 +47,7 @@ Next.js 15.1.6, Docker 29.5.3 (daemon unavailable).
 - HMAC-SHA256 payment webhooks, delete receipts and canonical-JSON integrity
   seals; constant-time comparison for seals.
 - API and web responses set CSP, `nosniff`, `SAMEORIGIN`, `no-referrer` and a
-  strict Permissions-Policy.
+  strict policy header.
 
 ## Localization
 
@@ -79,10 +79,10 @@ Next.js 15.1.6, Docker 29.5.3 (daemon unavailable).
 
 ## Privacy
 
-- No analytics, ads, crash reporting, proprietary SDKs or telemetry.
+- No analytics, ads, crash reporting, closed SDKs or telemetry.
 - Vault uses localStorage only; destruction emits a local signed-style receipt.
 - API responses are `no-store`; CORS wildcard without credentials.
-- Legal pages cover the MIT licence, payments, retention, /health disclaimers and
+- Legal pages cover the MIT terms, payments, retention, /health disclaimers and
   attribution of referenced product names.
 
 ## Known limits

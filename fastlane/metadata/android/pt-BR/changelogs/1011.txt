@@ -1,5 +1,5 @@
 Auditoria E2E completa: 61 módulos verificados um a um, zero botões mortos.
 Ponte nativa de copiar e baixar dentro do APK.
 Diálogos JS (alert/confirm/prompt) visíveis no WebView e permissões de câmera tratadas.
-Normalização do Device ID no Keygen para nenhuma licença falhar.
+Normalização do Device ID no Keygen para nenhuma chave falhar.
 Testes interativos automatizados dos fluxos principais.

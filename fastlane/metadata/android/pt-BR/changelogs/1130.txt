@@ -3,4 +3,4 @@ v11.3.0 — Pagamento e ativação de verdade
 • Preços em USD, ARS, BRL e EUR com troca de moeda em um toque.
 • 5 planos: Torneio 7D, Jogador 30D, Técnico Anual, Vitalício e Pacote Clube de 5 aparelhos.
 • Pedido pronto com seu Device ID: copie ou envie pelo chat.
-• O criador gera até 5 licenças Clube de uma vez.
+• O criador gera até 5 chaves Clube de uma vez.

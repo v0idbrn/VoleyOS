@@ -296,7 +296,9 @@ def _licensed_request(
 @router.get("/jobs/{job_id}/preview")
 def preview(
     job_id: str,
-    x_volleyos_license: str | None = Header(default=None, alias="X-VoleyOS-License"),
+    x_volleyos_license: str | None = Header(
+        default=None, alias="X-VoleyOS-License", include_in_schema=False
+    ),
     x_creator_key: str | None = Header(default=None, alias="X-Creator-Key"),
 ) -> dict[str, Any]:
     job = _job_or_404(job_id)
@@ -338,7 +340,9 @@ def preview(
 def download(
     job_id: str,
     format: str = "xlsx",
-    x_volleyos_license: str | None = Header(default=None, alias="X-VoleyOS-License"),
+    x_volleyos_license: str | None = Header(
+        default=None, alias="X-VoleyOS-License", include_in_schema=False
+    ),
     x_creator_key: str | None = Header(default=None, alias="X-Creator-Key"),
 ) -> Response:
     job = _job_or_404(job_id)

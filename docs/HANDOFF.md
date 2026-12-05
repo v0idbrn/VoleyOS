@@ -2,7 +2,7 @@
 
 ## Sprint 0 - setup
 - Monorepo scaffolded: `backend/`, `frontend/`, `fastlane/`, `docs/`, `.agents/skills/`.
-- MIT `LICENSE`, `THIRD_PARTY_LICENSES.md`, `AGENTS.md`.
+- Open-source terms and dependency notices.
 - Backend venv installed, frontend dependencies installed.
 
 ## Sprint 1 - engines 1-6
@@ -31,12 +31,12 @@
 
 ## Sprint 5 - legal pages
 - `/es|en|pt/legal/<doc>` for terms, privacy, disclaimer and attribution (12 SSG routes).
-- Content covers MIT licence, HMAC paywall, ephemeral vault, Cloud data retention,
+- Content covers MIT terms, HMAC paywall, ephemeral vault, Cloud data retention,
   /VAR/health disclaimers and attribution of referenced product names.
 - 21 vitest tests green.
 
 ## Sprint 6 - open-source store, PWA, store metadata
-- PWA: 192/512/maskable icons + apple touch + favicon, installable manifest with
+- PWA: 192/512/maskable icons + home-screen icon + favicon, installable manifest with
   shortcuts, offline service worker (shell precache, API bypass), auto-register.
 - open-source store: `.fdroid.yml` template, `docs/FDROID_SUBMISSION_GUIDE.md`, fastlane
   metadata (title/description/changelog) in en-US, es-ES, pt-BR, FUNDING.yml.
@@ -72,7 +72,7 @@
 - `README.md`: Docker quick start, API surface, docs index and v1.0.0 status.
 - Skip link to stations for keyboard users; focus-visible styles preserved.
 - Final gates: 202 backend tests, 25 frontend tests, 140 static pages.
-- Published to https://github.com/v0idbrn/VoleyOS and tagged `v1.0.0`.
+- Published to the project repository and tagged `v1.0.0`.
 
 ## Sprint 10 - engines 13-18
 - `rules.py`: court/jump bounds, set closure and score validation.
@@ -91,7 +91,7 @@
   (429 + `Retry-After`), XSS/HTML/control-char sanitisation and formula-injection
   protection.
 - `main.py` 2.0.0 with CSP, nosniff, SAMEORIGIN, no-referrer and
-  Permissions-Policy on API and web.
+  policy header on API and web.
 - `routes.py` forbids extra fields, whitelists modules, sanitises jobs and adds
   `POST /api/v1/security/verify-seal`.
 - `excel_exporter.py` protects summary/detail/CSV cells and headers.
@@ -178,12 +178,12 @@
 - High-contrast mode, reduced motion, safe-area padding and mobile toasts.
 
 ## Sprint 33 - native APK
-- `android/` WebView shell (`WebViewAssetLoader`, minSdk 24, target 35) serving
+- mobile WebView shell (`WebViewAssetLoader`, minSdk 24, target 35) serving
   the static export from `frontend/out`; core use is fully offline.
 - `build_apk.sh` / `build_apk.bat`; signed universal APK artifact.
 
 ## Sprint 34 - APK CI
-- `.github/workflows/android-apk.yml`: Node 20, JDK 21, Android SDK, Gradle
+- mobile APK workflow: Node 20, JDK 21, mobile SDK, Gradle
   8.10.2, static build, keystore generation, signed release APK and tag upload.
 
 ## Sprint 35 - SEO and docs
@@ -225,7 +225,7 @@
 - `stations.tsx` wired for all sprint-39 engines with engine preview payloads;
   module metadata for 51-60 added to `modules.ts`.
 
-## Sprint 41 - Java/Kotlin/Android bridge v2
+## Sprint 41 - Java/Kotlin/mobile bridge v2
 - `GymScreenActivity.kt` (Kotlin/Compose-free, WebView full-screen).
 - `MainActivity.java`: `VosleyOSBridge` with `openGymScreen(String payloadJson)`
   launching `GymScreenActivity`, native Copy/Paste long-press listener and
@@ -241,10 +241,10 @@
 - Legacy `README.en.md` duplicate removed.
 
 ## Current state
-- 60 Decimal engines + TS mirrors, FastAPI API with security shield, HMAC
+- 60 Decimal engines + TS mirrors, API service with security shield, HMAC
   paywall and SQLite WAL live rooms, trilingual hub with 60 stations, static
-  export build, PWA/open-source store metadata, Docker/Render/CI and Android APK CI.
-- Android shell: agp 8.5.2 / jdk17, JNI-free JS bridge, gym screen activity,
+  export build, PWA/open-source store metadata, Docker/Render/CI and APK CI.
+- mobile shell: agp 8.5.2 / jdk17, JNI-free JS bridge, gym screen activity,
   adaptive icon, volumes-based scoring and native copy/paste.
 - Known limits: no user auth, no live checkout provider, no WebSocket live
   rooms (polling fallback), Docker images unbuilt locally, live rooms poll

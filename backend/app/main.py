@@ -15,7 +15,7 @@ app = FastAPI(
     version="8.0.0",
     description=(
         "60 volleyball engines: biomechanics, rotations, scouting, scoreboards, "
-        "tournaments, pickup, OBS overlay, pocket VAR, beach, volleycards, tempo, "
+        "tournaments, pickup, stream overlay, pocket VAR, beach, volleycards, tempo, "
         "ACWR, block shadow, seams, setter IQ, lineup slips, integrity seals, "
         "offline capsules, referee cards, substitutions, court split, fan signals, "
         "setter playbooks, MVP awards, timeout chalkboards, momentum coaching, "
@@ -24,14 +24,12 @@ app = FastAPI(
         "play-by-play narration, player career passports, aerodynamics, rally "
         "clipping, recruiting dossiers, system transitions, deception reading, "
         "inclusive adaptive volleyball, ELO ranking, team treasury, house rules, "
-        "arena DJ cues, court slang, air-gapped QR sync, gym screens, FIVB "
+        "arena DJ cues, court slang, air-gapped QR sync, gym screens, "
         "scoresheets, offline video telestration, playbook animation, shot heatmaps, "
         "tournament nutrition, injury prehab, tiebreak command, bracket design, "
         "sponsor decks, head-to-head history and peripheral reflex tests. "
         "Decimal-only maths, no telemetry."
     ),
-    contact={"name": "VolleyOS Global", "url": "https://github.com/v0idbrn/VoleyOS"},
-    license_info={"name": "MIT", "url": "https://opensource.org/license/mit"},
 )
 
 app.add_middleware(SecurityShieldMiddleware)

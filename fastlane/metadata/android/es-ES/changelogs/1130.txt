@@ -3,4 +3,4 @@ v11.3.0 — Cobrá y activá Pro de verdad
 • Precios en USD, ARS, BRL y EUR con cambio de moneda en un toque.
 • 5 planes: Torneo 7D, Jugador 30D, DT Anual, Vitalicio y Pack Club de 5 dispositivos.
 • Pedido listo con tu Device ID: copialo o mandalo por chat.
-• El creador genera hasta 5 licencias Club de una sola vez.
+• El creador genera hasta 5 claves Club de una sola vez.
